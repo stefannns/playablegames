@@ -13,7 +13,8 @@
     "cdn:upload:minitt:dry": "python3 scripts/cdn/upload_minitt_resource_cdn.py --dry-run",
     "preview": "vite preview",
     "agentation:server": "agentation-mcp server",
-    "agentation:doctor": "agentation-mcp doctor"
+    "agentation:doctor": "agentation-mcp doctor",
+    "build:fyp": "node scripts/build-fyp.mjs"
   },
   "dependencies": {
     "@byted-tiktok/fly-color-wasm-lib": "^1.0.2",

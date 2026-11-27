@@ -1,4 +1,5 @@
-import { isPlayableContentId } from "./components/playable_content";
+import { ITALIAN_ONLY } from "./components/playable_review_italian.mjs";
+import { DEFAULT_PLAYABLE_CONTENT_ID, isPlayableContentId } from "./components/playable_content";
 import { PlayableFeedCard } from "./components/playable_feed";
 import { usePlayableNavigation } from "./components/playable_navigation";
 import { PLAYABLE_BATCH_GAMES, isBatchReview } from "./components/playable_batch_games";
@@ -132,7 +133,7 @@ export default function HomePage({
       return { feedIndex: 0, imageIndex: 0, feedId: null as string | null };
     }
     const params = new URLSearchParams(window.location.search);
-    const feedId = params.get(HOME_FEED_PARAM) ?? (window.location.pathname === "/app/home/playable" ? "playable-hotpot" : null);
+    const feedId = params.get(HOME_FEED_PARAM) ?? (window.location.pathname === "/app/home/playable" ? DEFAULT_PLAYABLE_CONTENT_ID : null);
     const imageIndex = Number.parseInt(
       params.get(HOME_FEED_IMAGE_PARAM) ?? "0",
       10,
@@ -162,7 +163,7 @@ export default function HomePage({
       ? PLAYABLE_BATCH_GAMES[content.id as keyof typeof PLAYABLE_BATCH_GAMES] : null;
     if (!game) return;
     if (window.parent !== window && reviewHost) {
-      window.parent.postMessage({type:"playable-batch-selection",taskId:game.taskId,total:homeFeedItemContents.length,reviewPool:new URLSearchParams(window.location.search).get("reviewPool"),reviewLocale:new URLSearchParams(window.location.search).get("lang")==="it"?"it":"en"}, reviewHost === "null" ? "*" : reviewHost);
+      window.parent.postMessage({type:"playable-batch-selection",taskId:game.taskId,total:homeFeedItemContents.length,reviewPool:new URLSearchParams(window.location.search).get("reviewPool"),reviewLocale:ITALIAN_ONLY||new URLSearchParams(window.location.search).get("lang")==="it"?"it":"en"}, reviewHost === "null" ? "*" : reviewHost);
     }
     const url = new URL(window.location.href);
     url.searchParams.set("feed", content.id);

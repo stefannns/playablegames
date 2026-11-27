@@ -4,6 +4,7 @@
 .playable-feed-media { position:absolute; top:var(--playable-header-height, var(--home-tabs-below-top)); left:0; right:0; height:var(--playable-stage-height, 0px); }
 .playable-stage { position:relative; width:100%; height:100%; overflow:hidden; border-radius:32px; isolation:isolate; container-type:inline-size; background:#171717; }
 .playable-still-cover { position:absolute; inset:0; z-index:1; width:100%; height:100%; object-fit:contain; pointer-events:none; background:linear-gradient(to bottom, rgb(var(--playable-top-rgb)), rgb(var(--playable-bottom-rgb))); }
+.playable-still-cover.batch3-still-cover { object-fit:cover; object-position:center; background:transparent; }
 .playable-feed-card:not([data-playing="true"]) .playable-stage { border-radius:0; }
 .playable-feed-card[data-playing="true"] .playable-stage { border-radius:32px; }
 .playable-stage-photo { position:absolute; width:126.38%; max-width:none; height:109.86%; left:-13.32%; top:-1.24%; object-fit:cover; }

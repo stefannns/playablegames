@@ -1,8 +1,9 @@
 import { PLAYABLE_CONTENT, type PlayableContentId } from "./playable_content";
 import { showcaseFrameSource, showcaseGameCount } from "./playable_batch_showcase.mjs";
-import {isItalianReview,localizedReviewSource,italianGames} from "./playable_review_italian.mjs";
-import { BATCH1_STILL_COVERS } from "./playable_still_covers";
-import { BATCH3_STILL_COVERS } from "./batch3_still_covers";
+import {ITALIAN_ONLY,isItalianReview,localizedReviewSource,localizedReviewCover,italianGames} from "./playable_review_italian.mjs";
+import { BATCH1_STILL_COVERS, BATCH2_STILL_COVERS } from "./playable_still_covers";
+import { BATCH3_GENERATED_COVERS } from "./batch3_generated_covers";
+import { BATCH3_LIVE_COVER_IDS, liveFirstFrameSource } from "./batch3_live_covers";
 import { usePlayableExitGesture } from "./playable_exit_gesture";
 import { ThemeScope } from "../../../context/theme";
 import { usePlayablePalette } from "./playable_palette";
@@ -52,17 +53,24 @@ function openPlayableComments(contentId: PlayableContentId, root: HTMLElement | 
   openCommentPanelFor(key);
 }
 function Asset({ src, size = 22 }: { src: string; size?: number }) { return <img src={src} width={size} height={size} alt="" />; }
-export function PlayableStage({ playing, contentId }: { playing: boolean; contentId: PlayableContentId }) {
+function stillCoverSource(contentId: PlayableContentId) {
+  const taskId = contentId.replace(/^playable-batch-/, "");
+  const showStillCover = ITALIAN_ONLY || new URLSearchParams(window.location.search).get("cover") === "still";
+  const batch1Cover = contentId.startsWith("playable-batch-") && BATCH1_STILL_COVERS.has(taskId) && showStillCover
+    ? `/resource/playable-covers/batch1/${taskId}.png?v=covers-20261110-b6b2660f0f` : undefined;
+  const batch2Cover = contentId.startsWith("playable-batch-") && BATCH2_STILL_COVERS.has(taskId) && showStillCover
+    ? `/resource/playable-covers/batch2/${taskId}.png?v=batch2-still-actions-v10-20261116` : undefined;
+  const batch3Cover = showStillCover ? BATCH3_GENERATED_COVERS[taskId]?.[isItalianReview(contentId,window.location.search) ? "it" : "en"] : undefined;
+  return (showStillCover ? localizedReviewCover(contentId,window.location.search) : undefined) ?? batch1Cover ?? batch2Cover ?? batch3Cover;
+}
+export function PlayableStage({ playing, contentId, stillCover }: { playing: boolean; contentId: PlayableContentId; stillCover?: string }) {
   const content = PLAYABLE_CONTENT[contentId];
   const taskId = contentId.replace(/^playable-batch-/, "");
-  const batch3Cover = BATCH3_STILL_COVERS[taskId];
-  const batch1Cover = contentId.startsWith("playable-batch-") && BATCH1_STILL_COVERS.has(taskId) && new URLSearchParams(window.location.search).get("cover") === "still"
-    ? `/resource/playable-covers/batch1/${taskId}.png?v=covers-20261110-b6b2660f0f` : undefined;
-  const stillCover = batch3Cover || batch1Cover;
+  const batch3LiveCover = BATCH3_LIVE_COVER_IDS.has(taskId);
   const [coverFailed, setCoverFailed] = useState(false);
-  const [freshFrameReady, setFreshFrameReady] = useState(false);
   useEffect(() => { setCoverFailed(false); }, [contentId]);
-  const frameSource = localizedReviewSource(contentId,showcaseFrameSource(contentId, content.src, window.location.search),window.location.search);
+  const gameSource = localizedReviewSource(contentId,showcaseFrameSource(contentId, content.src, window.location.search),window.location.search);
+  const frameSource = batch3LiveCover ? liveFirstFrameSource(gameSource) : gameSource;
   const frame = useRef<HTMLIFrameElement>(null);
   const batch = contentId.startsWith("playable-batch-");
   const [loaded, setLoaded] = useState(false);
@@ -85,28 +93,19 @@ export function PlayableStage({ playing, contentId }: { playing: boolean; conten
   }, [batch]);
   useEffect(() => {
     const iframe = frame.current;
-    if (batch3Cover && !wasPlaying.current && playing && iframe && loaded) {
-      // The still cover must never leave a player in a running preview state.
-      setFreshFrameReady(false);
-      iframe.contentWindow?.location.reload();
-    } else {
-      // Update the current document even when same-URL navigation is a no-op.
-      iframe?.contentWindow?.postMessage({ type: "playable-active", active: playing }, "*");
-    }
-    if (!playing) setFreshFrameReady(false);
+    // The Batch 3 cover is the paused game itself; entering resumes that frame.
+    iframe?.contentWindow?.postMessage({ type: "playable-active", active: playing }, "*");
     if (wasPlaying.current && !playing && iframe && loaded) {
       // Reload only the embedded game on exit; preserve the outer stage geometry.
-      if (batch3Cover) iframe.contentWindow?.location.reload();
-      else iframe.src = `${frameSource}#services=`;
+      iframe.src = `${frameSource}#services=`;
     }
     wasPlaying.current = playing;
-  }, [playing, frameSource, loaded, batch3Cover]);
+  }, [playing, frameSource, loaded, batch3LiveCover]);
   return <div className="playable-stage" data-electron-smooth-corner>
-    <iframe ref={frame} title={content.title} className="playable-html-frame" src={loaded ? `${frameSource}#services=` : "about:blank"} sandbox={playableSandbox(content.src)} allow={PLAYABLE_FRAME_ALLOW} onLoad={() => {
+    <iframe ref={frame} title={content.title} className="playable-html-frame" data-live-first-frame={batch3LiveCover || undefined} src={loaded ? `${frameSource}#services=` : "about:blank"} sandbox={playableSandbox(content.src)} allow={PLAYABLE_FRAME_ALLOW} onLoad={() => {
       frame.current?.contentWindow?.postMessage({ type: "playable-active", active: playing }, "*");
-      if (playing && loaded) setFreshFrameReady(true);
     }} tabIndex={playing ? 0 : -1} />
-    {stillCover && !coverFailed && (!playing || (batch3Cover && !freshFrameReady)) && <img className="playable-still-cover" data-playable-still-cover src={stillCover} alt="" onError={() => setCoverFailed(true)} />}
+    {stillCover && !coverFailed && !playing && <img className={"playable-still-cover" + (BATCH3_GENERATED_COVERS[taskId] ? " batch3-still-cover" : "")} data-playable-still-cover src={stillCover} alt="" onError={() => setCoverFailed(true)} />}
   </div>;
 }
 
@@ -119,9 +118,10 @@ export function PlayableFeedCard({ onPlay, playing, contentId }: { onPlay: () =>
   const state = useEngagement(contentId);
   const [share, setShare] = useState(false);
   const [cardRef, sheetRoot] = useFrameRoot<HTMLElement>();
-  const paletteStyle = usePlayablePalette(cardRef, content.src);
+  const stillCover = stillCoverSource(contentId);
+  const paletteStyle = usePlayablePalette(cardRef, content.src, stillCover);
   return <article ref={cardRef} style={paletteStyle} data-playing={playing} className="playable-feed-card" aria-label={content.title + " feed"}>
-    <div className="playable-feed-media"><PlayableStage playing={playing} contentId={contentId} /></div>
+    <div className="playable-feed-media"><PlayableStage playing={playing} contentId={contentId} stillCover={stillCover} /></div>
     <div className="playable-feed-tint playable-feed-tint-top" /><div className="playable-feed-tint playable-feed-tint-bottom" />
     {!playing && <button type="button" className="playable-preview-hit" data-feed-preview-tap aria-label={italian?`Gioca: ${content.title}`:`Play ${content.title}`} onClick={onPlay}>
       <span className="playable-launch"><Asset src="/resource/playable-feed/joystick.svg" size={20} />{italian?'Tocca per giocare':'Tap to play'}</span>

@@ -118,23 +118,82 @@ export function dominantColor(pixels: Uint8ClampedArray): RGB | undefined {
 }
 
 /** Samples the rendered, cropped Playable content, before the feed overlays. */
-export function usePlayablePalette(cardRef: RefObject<HTMLElement | null>, mediaSrc: string = PLAYABLE_MEDIA.src) {
+export function usePlayablePalette(cardRef: RefObject<HTMLElement | null>, mediaSrc: string = PLAYABLE_MEDIA.src, coverSrc?: string) {
   const config = PLAYABLE_MEDIA.palette;
-  const cached = initialPalettes.get(mediaSrc);
+  const paletteKey = coverSrc ? `${mediaSrc}|cover=${coverSrc}` : mediaSrc;
+  const cached = initialPalettes.get(paletteKey);
   const resolve = (color: RGB, override: RGB | undefined) =>
     override ?? adjustLightness(color, config.lightnessThreshold, config.lightnessReduction);
   const initialStyle = {
     "--playable-top-rgb": resolve(cached?.top ?? config.fallbackTop, config.topOverride).join(" "),
     "--playable-bottom-rgb": resolve(cached?.bottom ?? config.fallbackBottom, config.bottomOverride).join(" "),
   } as CSSProperties;
-  const [paletteState, setPaletteState] = useState(() => ({ mediaSrc, style: initialStyle }));
+  const [paletteState, setPaletteState] = useState(() => ({ mediaSrc: paletteKey, style: initialStyle }));
   useLayoutEffect(() => {
-    const setStyle = (style: CSSProperties) => setPaletteState({ mediaSrc, style });
+    const setStyle = (style: CSSProperties) => setPaletteState({ mediaSrc: paletteKey, style });
     const card = cardRef.current;
     const image = card?.querySelector<HTMLImageElement>(".playable-stage-photo");
     const stage = image?.parentElement;
     const frame = card?.closest<HTMLElement>("[data-app-frame-root]");
     const iframe = card?.querySelector<HTMLIFrameElement>("iframe");
+    // Match the original SDK image path: sample the rendered stage crop, before
+    // the tint overlays. Raw 3:4 source bands differ from the visible FYP crop.
+    const coverStage = card?.querySelector<HTMLElement>(".playable-stage");
+    if (coverSrc && card && frame && coverStage) {
+      let cancelled = false;
+      let colors = initialPalettes.get(paletteKey);
+      const update = () => {
+        if (cancelled) return;
+        setStyle({
+          "--playable-top-rgb": resolve(colors?.top ?? config.fallbackTop, config.topOverride).join(" "),
+          "--playable-bottom-rgb": resolve(colors?.bottom ?? config.fallbackBottom, config.bottomOverride).join(" "),
+          "--playable-screen-height": `${frame.getBoundingClientRect().height}px`,
+        } as CSSProperties);
+      };
+      const cover = new Image();
+      const sample = () => {
+        if (cancelled || !cover.naturalWidth || !cover.naturalHeight) { update(); return; }
+        const displayed = card.querySelector<HTMLImageElement>(".playable-still-cover");
+        // Keep the preview palette unchanged while its image is hidden in play.
+        if (!displayed) { update(); return; }
+        const stageRect = coverStage.getBoundingClientRect(), rect = displayed.getBoundingClientRect();
+        if (![stageRect.width, stageRect.height, rect.width, rect.height].every(value => Number.isFinite(value) && value > 0)) return;
+        const contain = getComputedStyle(displayed).objectFit === "contain";
+        const fit = (contain ? Math.min : Math.max)(rect.width / cover.naturalWidth, rect.height / cover.naturalHeight);
+        const width = cover.naturalWidth * fit, height = cover.naturalHeight * fit;
+        const scale = 96 / stageRect.width;
+        const layoutKey = `${paletteKey}|crop=${(stageRect.height / stageRect.width).toFixed(4)}|fit=${contain ? "contain" : "cover"}`;
+        const saved = initialPalettes.get(layoutKey);
+        if (saved) { colors = saved; update(); return; }
+        try {
+          const canvas = document.createElement("canvas");
+          canvas.width = 96;
+          canvas.height = Math.max(4, Math.round(96 * stageRect.height / stageRect.width));
+          const context = canvas.getContext("2d", { willReadFrequently: true });
+          if (!context) return;
+          context.drawImage(cover,
+            (rect.left - stageRect.left + (rect.width - width) / 2) * scale,
+            (rect.top - stageRect.top + (rect.height - height) / 2) * scale,
+            width * scale, height * scale);
+          const band = Math.max(1, Math.floor(canvas.height * config.sampleFraction));
+          const top = dominantColor(context.getImageData(0, 0, canvas.width, band).data);
+          const bottom = dominantColor(context.getImageData(0, canvas.height - band, canvas.width, band).data);
+          if (!top || !bottom) return;
+          colors = { top, bottom };
+          initialPalettes.set(layoutKey, colors);
+          initialPalettes.set(paletteKey, colors);
+          update();
+        } catch { /* A missing or unreadable cover must never interrupt the feed. */ }
+      };
+      cover.onload = sample;
+      cover.onerror = () => { /* Retain neutral chrome until another cover is selected. */ };
+      cover.src = coverSrc;
+      const observer = typeof ResizeObserver === "function" ? new ResizeObserver(sample) : undefined;
+      observer?.observe(frame);
+      observer?.observe(coverStage);
+      update();
+      return () => { cancelled = true; cover.onload = null; cover.onerror = null; observer?.disconnect(); };
+    }
     if (iframe && frame) {
       const saved = initialPalettes.get(mediaSrc);
       const normalize = (color: RGB, override: RGB | undefined) =>
@@ -204,7 +263,7 @@ export function usePlayablePalette(cardRef: RefObject<HTMLElement | null>, media
     image.addEventListener("load", sample);
     sample();
     return () => { cancelled = true; observer.disconnect(); image.removeEventListener("load", sample); };
-  }, [cardRef, config, mediaSrc]);
+  }, [cardRef, config, mediaSrc, coverSrc, paletteKey]);
   // A recycled card must never paint a previous game's palette for one frame.
-  return paletteState.mediaSrc === mediaSrc ? paletteState.style : initialStyle;
+  return paletteState.mediaSrc === paletteKey ? paletteState.style : initialStyle;
 }

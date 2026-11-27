@@ -39,3 +39,32 @@ export const BATCH1_STILL_COVERS = new Set<string>([
   "height_together_20261019",
   "eh_catch_the_hair_20261020"
 ]);
+
+// Curated 3:4 still artwork for the current Batch 2 collection.
+export const BATCH2_STILL_COVERS = new Set<string>([
+  "playable2_20260927020825_kxh9p4",
+  "playable2_20260928023148_i47u62",
+  "playable2_20260928023148_kiq9wu",
+  "playable2_20260928024159_iasubp",
+  "playable2_20261001225611_9its9h",
+  "playable2_20261001230222_8qptsc",
+  "eh_feed_your_friend_20261020",
+  "eh_hair_shave_20261020",
+  "eh_makeover_20261020",
+  "playable2_20261028202811_hz9v37",
+  "playable2_20261028202811_rf6gbi",
+  "playable2_20261028202811_dsl58j",
+  "playable2_20261028202811_gia8r5",
+  "playable2_20261028202811_5uuyhb",
+  "playable2_20261028202811_ke0xpl",
+  "playable2_20261029183430_hxuf8g",
+  "playable2_20261029183430_v5avg1",
+  "playable2_20261029183430_9mlt5d_88b",
+  "playable2_20261029183430_ctpmni",
+  "playable2_20261029183430_cvsxhd",
+  "playable2_20261105004109_ifgmqt",
+  "playable2_20261106233254_5hr2uj",
+  "playable2_20261106233254_pa6hu0",
+  "playable2_20261106233254_599qyk",
+  "playable2_20261106233254_j7lmui",
+]);

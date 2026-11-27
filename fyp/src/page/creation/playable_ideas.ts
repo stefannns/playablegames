@@ -1,4 +1,3 @@
-import { PLAYABLE_CONTENT } from "../home/components/playable_content";
 
 /** Each color owns a prompt and the referenced trick/meme selection. */
 export const CAMERA_TOKEN = "\uFFFC";
@@ -31,7 +30,7 @@ export const PLAYABLE_IDEAS = [
  * feed's rooftops game, patched (…-tweakable.html) to take live physics multipliers from the Modify sheet.
  */
 const IDEA_GAMES: Partial<Record<number, { src: string; title: string }>> = {
-  3: { src: "/resource/playable-feed/pocket-FxQaSVTWh-game-tweakable.html", title: PLAYABLE_CONTENT["playable-rooftops"].title },
+  3: { src: "/resource/playable-feed/pocket-FxQaSVTWh-game-tweakable.html", title: "Rooftop swinging game" },
 };
 /** The Spider-man game recolored into a primeval forest (sky, fog, ground, trunk-like towers). */
 const FOREST_GAME = { src: "/resource/playable-feed/pocket-FxQaSVTWh-game-forest.html", title: "Forest swinging game" };

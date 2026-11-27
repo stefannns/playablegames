@@ -1,4 +1,4 @@
-import type { PlayableContentId } from "./playable_content";
+import { DEFAULT_PLAYABLE_CONTENT_ID, type PlayableContentId } from "./playable_content";
 import { useLayoutEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { useAppNavigation } from "../../../context/app_navigation";
@@ -10,7 +10,7 @@ export function usePlayableNavigation(overlayRoot: HTMLElement | null, reviewPag
   const { route, navigate } = useAppNavigation();
   const legacyDetail = route?.tab === "home" && route.sub.screen === "playable";
   const [playing, setPlaying] = useState(legacyDetail);
-  const [contentId, setContentId] = useState<PlayableContentId>("playable-hotpot");
+  const [contentId, setContentId] = useState<PlayableContentId>(DEFAULT_PLAYABLE_CONTENT_ID);
 
   // Keep the real chrome mounted while hidden so font wrapping, safe areas and
   // viewport changes all contribute to the same stage geometry in both modes.
@@ -45,7 +45,7 @@ export function usePlayableNavigation(overlayRoot: HTMLElement | null, reviewPag
   useLayoutEffect(() => { if (!onHome) setPlaying(false); }, [onHome]);
   function close() {
     setPlaying(false);
-    if (legacyDetail) navigate("/app/home?feed=playable-hotpot", { replace: true });
+    if (legacyDetail) navigate("/app/home?feed=" + DEFAULT_PLAYABLE_CONTENT_ID, { replace: true });
   }
   return {
     open: (id: PlayableContentId) => { setContentId(id); setPlaying(true); }, playing, contentId, close,

@@ -1,3 +1,4 @@
+import { ITALIAN_ONLY } from "./playable_review_italian.mjs";
 import type { FeedItemCardContent } from "./feed_item_card";
 import {
   resolveFeedCommentCount,
@@ -177,7 +178,7 @@ function withLibraryPlayables(items: FeedItemCardContent[]): FeedItemCardContent
   const games = Object.entries(PLAYABLE_LIBRARY).map(toFeedGame);
   const localGames = Object.entries(PLAYABLE_LOCAL_GAMES).map(toFeedGame);
   // Normal feed order: swipe up advances to the next game in the review list.
-  const showcase = isBatchReview() ? selectReviewShowcase(Object.entries({...PLAYABLE_BATCH_GAMES, ...PLAYABLE_PILOT_GAMES}), window.location.search) : null;
+  const showcase = !ITALIAN_ONLY && isBatchReview() ? selectReviewShowcase(Object.entries({...PLAYABLE_BATCH_GAMES, ...PLAYABLE_PILOT_GAMES}), window.location.search) : null;
   if (showcase) return showcase.map(toFeedGame);
   if (isBatchReview()) return selectReviewPool(Object.entries(PLAYABLE_BATCH_GAMES), window.location.search).map(toFeedGame);
   const at = items.findIndex((item) => item.id === "playable-comic") + 1;

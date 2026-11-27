@@ -1,1506 +1,1784 @@
 window.PlayableGameDownloads = {
   "playable2_20260924214501_peqvrc_game": {
-    "url": "/playablebatch1/downloads/01-playable2_20260924214501_peqvrc_game.zip",
-    "filename": "01-playable2_20260924214501_peqvrc_game.zip",
-    "bytes": 274928,
-    "files": 7,
-    "sha256": "eefc40ee338a3ca76916367fdf3b16e67c285977a0566089234835626329105f",
-    "language": "en",
+    "url": "/review/downloads/001-playable2_20260924214501_peqvrc-it.zip",
+    "filename": "001-playable2_20260924214501_peqvrc-it.zip",
+    "bytes": 388724,
+    "sha256": "7ef952242d186646bde5fd3831fc649a8803e49c0c22dd44987b41379c1de90e",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/01-playable2_20260924214501_peqvrc_game.zip",
-        "filename": "01-playable2_20260924214501_peqvrc_game.zip",
-        "bytes": 274928,
-        "files": 7,
-        "sha256": "eefc40ee338a3ca76916367fdf3b16e67c285977a0566089234835626329105f",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/01-Dual-Tap-Duel-Italian.zip",
-        "localUrl": "./downloads/batch1-it/01-Dual-Tap-Duel-Italian.zip",
-        "filename": "01-Dual-Tap-Duel-Italian.zip",
-        "bytes": 388726,
-        "files": 8,
-        "sha256": "c96036b9b78f3b01ea8a080e3bf34e0ab2c038fd4011fee9d834dd911b1edaf4",
+        "url": "/review/downloads/001-playable2_20260924214501_peqvrc-it.zip",
+        "filename": "001-playable2_20260924214501_peqvrc-it.zip",
+        "bytes": 388724,
+        "sha256": "7ef952242d186646bde5fd3831fc649a8803e49c0c22dd44987b41379c1de90e",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "draw_face": {
-    "url": "/playablebatch1/downloads/02-draw_face.zip",
-    "filename": "02-draw_face.zip",
-    "bytes": 132559,
-    "files": 8,
-    "sha256": "bdb23fa4e2698ea575b406ec5f2aa9297d706cd64a543e26e11113a9b489f721",
-    "language": "en",
+    "url": "/review/downloads/002-playable_20260924213804_34rslj-it.zip",
+    "filename": "002-playable_20260924213804_34rslj-it.zip",
+    "bytes": 236052,
+    "sha256": "4767aebcd8eb808c37df0c70b6ce9c819e9be86fad4d367dea3ccb1194928ca0",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/02-draw_face.zip",
-        "filename": "02-draw_face.zip",
-        "bytes": 132559,
-        "files": 8,
-        "sha256": "bdb23fa4e2698ea575b406ec5f2aa9297d706cd64a543e26e11113a9b489f721",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/02-Draw-Face-Italian.zip",
-        "localUrl": "./downloads/batch1-it/02-Draw-Face-Italian.zip",
-        "filename": "02-Draw-Face-Italian.zip",
-        "bytes": 236053,
-        "files": 9,
-        "sha256": "7243d9a4f5eebb002b9324f5cd311de2c95b7ae6f0c73a1fbccc346ac59c5c22",
+        "url": "/review/downloads/002-playable_20260924213804_34rslj-it.zip",
+        "filename": "002-playable_20260924213804_34rslj-it.zip",
+        "bytes": 236052,
+        "sha256": "4767aebcd8eb808c37df0c70b6ce9c819e9be86fad4d367dea3ccb1194928ca0",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable2_20260927020828_5pmrhn": {
-    "url": "/playablebatch1/downloads/03-playable2_20260927020828_5pmrhn.zip",
-    "filename": "03-playable2_20260927020828_5pmrhn.zip",
-    "bytes": 434842,
-    "files": 8,
-    "sha256": "684fc4f5a135882df2cae8b7f2300ee1eacbab5bfb4c0f63495ce85fe5fa8ea8",
-    "language": "en",
+    "url": "/review/downloads/003-playable2_20260927020828_5pmrhn-it.zip",
+    "filename": "003-playable2_20260927020828_5pmrhn-it.zip",
+    "bytes": 310083,
+    "sha256": "c268549ad3f9a3427a12fbb0f60ce7214c1a109b76b4bb14c96764586c8db615",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/03-playable2_20260927020828_5pmrhn.zip",
-        "filename": "03-playable2_20260927020828_5pmrhn.zip",
-        "bytes": 434842,
-        "files": 8,
-        "sha256": "684fc4f5a135882df2cae8b7f2300ee1eacbab5bfb4c0f63495ce85fe5fa8ea8",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/03-One-Stroke-Italian.zip",
-        "localUrl": "./downloads/batch1-it/03-One-Stroke-Italian.zip",
-        "filename": "03-One-Stroke-Italian.zip",
-        "bytes": 310094,
-        "files": 9,
-        "sha256": "fae28b9639c083d66432951eec72ab8a1a99c6037e332cfac13ba1d58154e0a9",
+        "url": "/review/downloads/003-playable2_20260927020828_5pmrhn-it.zip",
+        "filename": "003-playable2_20260927020828_5pmrhn-it.zip",
+        "bytes": 310083,
+        "sha256": "c268549ad3f9a3427a12fbb0f60ce7214c1a109b76b4bb14c96764586c8db615",
         "language": "it",
         "format": "template-v1"
       }
     }
-  },
-  "playable2_20260927020828_hix8pk": {
-    "url": "/playablebatch1/downloads/04-playable2_20260927020828_hix8pk.zip",
-    "filename": "04-playable2_20260927020828_hix8pk.zip",
-    "bytes": 259725,
-    "files": 10,
-    "sha256": "b5b5faa99af3eadf5477a1b56544630f9ed630a6afc58d9252c8af40a8b9ab92"
-  },
-  "playable2_20260927020828_iuyca5": {
-    "url": "/playablebatch1/downloads/05-playable2_20260927020828_iuyca5.zip",
-    "filename": "05-playable2_20260927020828_iuyca5.zip",
-    "bytes": 250384,
-    "files": 11,
-    "sha256": "b1dbec2046adda27d1a6e637bdcd9bcc3438ea572f9bac6f38fe7f2020834fc2"
   },
   "playable2_20260927020828_oumj12": {
-    "url": "/playablebatch1/downloads/06-playable2_20260927020828_oumj12.zip",
-    "filename": "06-playable2_20260927020828_oumj12.zip",
-    "bytes": 428847,
-    "files": 8,
-    "sha256": "7c8ce204b4679aed68cb60a2a603fc9b92fc0f475c35075397a0205f18f384a5",
-    "language": "en",
+    "url": "/review/downloads/006-playable2_20260927020828_oumj12-it.zip",
+    "filename": "006-playable2_20260927020828_oumj12-it.zip",
+    "bytes": 323650,
+    "sha256": "ca626caf4b279ab6200c02f58fd500358a05f0f6c9e56a80d650713f3e45af58",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/06-playable2_20260927020828_oumj12.zip",
-        "filename": "06-playable2_20260927020828_oumj12.zip",
-        "bytes": 428847,
-        "files": 8,
-        "sha256": "7c8ce204b4679aed68cb60a2a603fc9b92fc0f475c35075397a0205f18f384a5",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/06-String-Drawing-Italian-Fixed.zip",
-        "localUrl": "./downloads/batch1-it/06-String-Drawing-Italian-Fixed.zip",
-        "filename": "06-String-Drawing-Italian-Fixed.zip",
-        "bytes": 323652,
-        "files": 9,
-        "sha256": "1b3033d17af14caa97e6300ef686ebd120e7accd258f62a70ba895cb7ad4d448",
+        "url": "/review/downloads/006-playable2_20260927020828_oumj12-it.zip",
+        "filename": "006-playable2_20260927020828_oumj12-it.zip",
+        "bytes": 323650,
+        "sha256": "ca626caf4b279ab6200c02f58fd500358a05f0f6c9e56a80d650713f3e45af58",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
-  "playable2_20260927020828_9vxaxo": {
-    "url": "/playablebatch1/downloads/07-playable2_20260927020828_9vxaxo.zip",
-    "filename": "07-playable2_20260927020828_9vxaxo.zip",
-    "bytes": 357896,
-    "files": 18,
-    "sha256": "683ce1ee6f573f714353a6fc522ff5d80f869929daa666d58861f8541c1650a9"
-  },
-  "playable2_20260927020828_bnkh36": {
-    "url": "/playablebatch1/downloads/08-playable2_20260927020828_bnkh36.zip",
-    "filename": "08-playable2_20260927020828_bnkh36.zip",
-    "bytes": 2308778,
-    "files": 39,
-    "sha256": "d98e564712c205707138bc4d5958962de13fcf2834147d5927352745e577ec11"
-  },
   "playable2_20260927020828_86gl5z": {
-    "url": "/playablebatch1/downloads/09-playable2_20260927020828_86gl5z.zip",
-    "filename": "09-playable2_20260927020828_86gl5z.zip",
-    "bytes": 546501,
-    "files": 12,
-    "sha256": "d089f6c4066f936081c3ae427fb7a9cda71ffb87a84538b130e7caf27648ff2a",
-    "language": "en",
+    "url": "/review/downloads/009-playable2_20260927020828_86gl5z-it.zip",
+    "filename": "009-playable2_20260927020828_86gl5z-it.zip",
+    "bytes": 487268,
+    "sha256": "02bcc3cf1d8cd47e58f3c369641a40d4652b562f56ed96ce39627c6141c01521",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/09-playable2_20260927020828_86gl5z.zip",
-        "filename": "09-playable2_20260927020828_86gl5z.zip",
-        "bytes": 546501,
-        "files": 12,
-        "sha256": "d089f6c4066f936081c3ae427fb7a9cda71ffb87a84538b130e7caf27648ff2a",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/09-Color-Match-Italian.zip",
-        "localUrl": "./downloads/batch1-it/09-Color-Match-Italian.zip",
-        "filename": "09-Color-Match-Italian.zip",
-        "bytes": 487272,
-        "files": 13,
-        "sha256": "7ed99c2536351c359664776bd1ed1e494f04d1225d43bb78339b6b16383d00b1",
+        "url": "/review/downloads/009-playable2_20260927020828_86gl5z-it.zip",
+        "filename": "009-playable2_20260927020828_86gl5z-it.zip",
+        "bytes": 487268,
+        "sha256": "02bcc3cf1d8cd47e58f3c369641a40d4652b562f56ed96ce39627c6141c01521",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable2_20260927020828_y5a1vt": {
-    "url": "/playablebatch1/downloads/10-playable2_20260927020828_y5a1vt.zip",
-    "filename": "10-playable2_20260927020828_y5a1vt.zip",
-    "bytes": 360146,
-    "files": 9,
-    "sha256": "943bebae713ea128b9e809f49e02f4085a2b585c270b5b899fac14ed1bfe1187",
-    "language": "en",
+    "url": "/review/downloads/010-playable2_20260927020828_y5a1vt-it.zip",
+    "filename": "010-playable2_20260927020828_y5a1vt-it.zip",
+    "bytes": 312663,
+    "sha256": "5409821045d6e5b3bbc45939ecd9d69e926ca0e7c1c4655737fadea7909156d1",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/10-playable2_20260927020828_y5a1vt.zip",
-        "filename": "10-playable2_20260927020828_y5a1vt.zip",
-        "bytes": 360146,
-        "files": 9,
-        "sha256": "943bebae713ea128b9e809f49e02f4085a2b585c270b5b899fac14ed1bfe1187",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/10-Color-Wheel-Italian.zip",
-        "localUrl": "./downloads/batch1-it/10-Color-Wheel-Italian.zip",
-        "filename": "10-Color-Wheel-Italian.zip",
-        "bytes": 312662,
-        "files": 10,
-        "sha256": "5e4d07ae62040f509e9d8cc1b98c0526999dfd4663027feb97921846a4e9a0bd",
+        "url": "/review/downloads/010-playable2_20260927020828_y5a1vt-it.zip",
+        "filename": "010-playable2_20260927020828_y5a1vt-it.zip",
+        "bytes": 312663,
+        "sha256": "5409821045d6e5b3bbc45939ecd9d69e926ca0e7c1c4655737fadea7909156d1",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable2_20260927021659_jfkvov": {
-    "url": "/playablebatch1/downloads/11-playable2_20260927021659_jfkvov.zip",
-    "filename": "11-playable2_20260927021659_jfkvov.zip",
-    "bytes": 260746,
-    "files": 6,
-    "sha256": "8f80ee872e388e6560792287fe419b84819680e6db6fbb6c313248c32433df53"
-  },
-  "playable2_20260927020825_z23fv4": {
-    "url": "/playablebatch1/downloads/12-playable2_20260927020825_z23fv4.zip",
-    "filename": "12-playable2_20260927020825_z23fv4.zip",
-    "bytes": 1470165,
-    "files": 11,
-    "sha256": "a1896012c3ce153b42614f13694ea24c2f4417e95b2fbc0c2ddffe5e3b3d7254"
-  },
-  "playable2_20260927020825_iyfbfj": {
-    "url": "/playablebatch1/downloads/13-playable2_20260927020825_iyfbfj.zip",
-    "filename": "13-playable2_20260927020825_iyfbfj.zip",
-    "bytes": 261721,
-    "files": 7,
-    "sha256": "8a21dab2a39ebd2206d9eb81ba94c6c92c57925a5b873f7dc5ef63f0c2a28e71"
-  },
-  "playable2_20260927020825_hjn7q5": {
-    "url": "/playablebatch1/downloads/14-playable2_20260927020825_hjn7q5.zip",
-    "filename": "14-playable2_20260927020825_hjn7q5.zip",
-    "bytes": 579964,
-    "files": 9,
-    "sha256": "1b7ece5584eb0d9ad21305d1284eddad8956a7026267c54f017c029526f12b46",
-    "language": "en",
+    "url": "/review/downloads/Quanto%20siete%20affini.zip",
+    "filename": "Quanto siete affini.zip",
+    "bytes": 1177681,
+    "sha256": "14dadcf5d1190e850e0272af03ad0470f3048868ce737959cc1c58a3ebae0ec5",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/14-playable2_20260927020825_hjn7q5.zip",
-        "filename": "14-playable2_20260927020825_hjn7q5.zip",
-        "bytes": 579964,
-        "files": 9,
-        "sha256": "1b7ece5584eb0d9ad21305d1284eddad8956a7026267c54f017c029526f12b46",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/14-Melody-Canvas-Italian.zip",
-        "localUrl": "./downloads/batch1-it/14-Melody-Canvas-Italian.zip",
-        "filename": "14-Melody-Canvas-Italian.zip",
-        "bytes": 1034837,
-        "files": 10,
-        "sha256": "c5450a6b1f5c9b04ffe6b378818f5bd6ecbc4371ed29dc8595220ba95ed9902a",
+        "url": "/review/downloads/Quanto%20siete%20affini.zip",
+        "filename": "Quanto siete affini.zip",
+        "bytes": 1177681,
+        "sha256": "14dadcf5d1190e850e0272af03ad0470f3048868ce737959cc1c58a3ebae0ec5",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "playable2_20260927020825_hjn7q5": {
+    "url": "/review/downloads/014-playable2_20260927020825_hjn7q5-it.zip",
+    "filename": "014-playable2_20260927020825_hjn7q5-it.zip",
+    "bytes": 1034835,
+    "sha256": "49925712ee1b6e4afe2118f3c5060a6c367309135b5f73d77491b0bff6255ae6",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/014-playable2_20260927020825_hjn7q5-it.zip",
+        "filename": "014-playable2_20260927020825_hjn7q5-it.zip",
+        "bytes": 1034835,
+        "sha256": "49925712ee1b6e4afe2118f3c5060a6c367309135b5f73d77491b0bff6255ae6",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable2_20260927020825_n4r34c": {
-    "url": "/playablebatch1/downloads/15-playable2_20260927020825_n4r34c.zip",
-    "filename": "15-playable2_20260927020825_n4r34c.zip",
-    "bytes": 437049,
-    "files": 8,
-    "sha256": "27147879384e6b48fd8841b0d06a45c2f85bcf1663c463d65b2f976b1f95ae29",
-    "language": "en",
+    "url": "/review/downloads/015-playable2_20260927020825_n4r34c-it.zip",
+    "filename": "015-playable2_20260927020825_n4r34c-it.zip",
+    "bytes": 318723,
+    "sha256": "5e4cb5139277bfce570c25ba83bb8737d362b5d25a341fb6548aa5875024f6e7",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/15-playable2_20260927020825_n4r34c.zip",
-        "filename": "15-playable2_20260927020825_n4r34c.zip",
-        "bytes": 437049,
-        "files": 8,
-        "sha256": "27147879384e6b48fd8841b0d06a45c2f85bcf1663c463d65b2f976b1f95ae29",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/15-Orbital-Circle-Italian.zip",
-        "localUrl": "./downloads/batch1-it/15-Orbital-Circle-Italian.zip",
-        "filename": "15-Orbital-Circle-Italian.zip",
-        "bytes": 318727,
-        "files": 9,
-        "sha256": "ff16feca193fb6de004b78b3bfd88122d53430a34e8d379ae0f439d99000a86a",
+        "url": "/review/downloads/015-playable2_20260927020825_n4r34c-it.zip",
+        "filename": "015-playable2_20260927020825_n4r34c-it.zip",
+        "bytes": 318723,
+        "sha256": "5e4cb5139277bfce570c25ba83bb8737d362b5d25a341fb6548aa5875024f6e7",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable2_20260927020825_lnwh1h": {
-    "url": "/playablebatch1/downloads/16-playable2_20260927020825_lnwh1h.zip",
-    "filename": "16-playable2_20260927020825_lnwh1h.zip",
-    "bytes": 546441,
-    "files": 8,
-    "sha256": "27d79a56f747fbf848235b9c95cb65a8081d5e306cb15ba032ef7aa25360212e",
-    "language": "en",
+    "url": "/review/downloads/016-playable2_20260927020825_lnwh1h-it.zip",
+    "filename": "016-playable2_20260927020825_lnwh1h-it.zip",
+    "bytes": 437095,
+    "sha256": "b6b9ae62744b7c048c0e62bdb53a1c93352a4e09d518d6b1cd6f82bdaa7fa738",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/16-playable2_20260927020825_lnwh1h.zip",
-        "filename": "16-playable2_20260927020825_lnwh1h.zip",
-        "bytes": 546441,
-        "files": 8,
-        "sha256": "27d79a56f747fbf848235b9c95cb65a8081d5e306cb15ba032ef7aa25360212e",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/16-Sand-Digging-Italian.zip",
-        "localUrl": "./downloads/batch1-it/16-Sand-Digging-Italian.zip",
-        "filename": "16-Sand-Digging-Italian.zip",
-        "bytes": 437721,
-        "files": 9,
-        "sha256": "23b4bc6f1237589500e4d49fc261a8098cbc12383c4ada6bc5aba429fe08f25a",
+        "url": "/review/downloads/016-playable2_20260927020825_lnwh1h-it.zip",
+        "filename": "016-playable2_20260927020825_lnwh1h-it.zip",
+        "bytes": 437095,
+        "sha256": "b6b9ae62744b7c048c0e62bdb53a1c93352a4e09d518d6b1cd6f82bdaa7fa738",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable2_20260927020825_ufhwuj": {
-    "url": "/playablebatch1/downloads/17-playable2_20260927020825_ufhwuj.zip",
-    "filename": "17-playable2_20260927020825_ufhwuj.zip",
-    "bytes": 3298100,
-    "files": 10,
-    "sha256": "bd4e3e59ae47e3ea4f59a0c7f51018bf045c9fb5a7b1190c9bd3a810a7af737d",
-    "language": "en",
+    "url": "/review/downloads/017-playable2_20260927020825_ufhwuj-it.zip",
+    "filename": "017-playable2_20260927020825_ufhwuj-it.zip",
+    "bytes": 3227191,
+    "sha256": "16c8684660b75a371cbf62e2160b2f0a1b72d86d00a7f8a0209c4001f61b2981",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/17-playable2_20260927020825_ufhwuj.zip",
-        "filename": "17-playable2_20260927020825_ufhwuj.zip",
-        "bytes": 3298100,
-        "files": 10,
-        "sha256": "bd4e3e59ae47e3ea4f59a0c7f51018bf045c9fb5a7b1190c9bd3a810a7af737d",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/17-Synthwave-Stack-Italian.zip",
-        "localUrl": "./downloads/batch1-it/17-Synthwave-Stack-Italian.zip",
-        "filename": "17-Synthwave-Stack-Italian.zip",
-        "bytes": 3227667,
-        "files": 10,
-        "sha256": "9ca6ea11076f870bb0d23202952503bb33186f1ba2b659e125aec3d49d7f7325",
+        "url": "/review/downloads/017-playable2_20260927020825_ufhwuj-it.zip",
+        "filename": "017-playable2_20260927020825_ufhwuj-it.zip",
+        "bytes": 3227191,
+        "sha256": "16c8684660b75a371cbf62e2160b2f0a1b72d86d00a7f8a0209c4001f61b2981",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable2_20260927020825_kxh9p4": {
-    "url": "/playablebatch1/downloads/18-playable2_20260927020825_kxh9p4.zip",
-    "filename": "18-playable2_20260927020825_kxh9p4.zip",
-    "bytes": 210159,
-    "files": 10,
-    "sha256": "948016c60a637b19448a86bed12bfbea311e2e38aec088769f4d7800d164689f"
+    "url": "/review/downloads/018-playable2_20260927020825_kxh9p4-it.zip",
+    "filename": "018-playable2_20260927020825_kxh9p4-it.zip",
+    "bytes": 1523703,
+    "sha256": "9006f11eb03f8b1a00116204e38323dc11d92f16e5cba4fa79edc34cbbeec608",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/018-playable2_20260927020825_kxh9p4-it.zip",
+        "filename": "018-playable2_20260927020825_kxh9p4-it.zip",
+        "bytes": 1523703,
+        "sha256": "9006f11eb03f8b1a00116204e38323dc11d92f16e5cba4fa79edc34cbbeec608",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
   },
   "playable2_20260927021136_x3i163": {
-    "url": "/playablebatch1/downloads/19-playable2_20260927021136_x3i163.zip",
-    "filename": "19-playable2_20260927021136_x3i163.zip",
-    "bytes": 305181,
-    "files": 6,
-    "sha256": "3e53bd02e049ec9b2c1b60de9e0a9d9843c508ed3661dcdc51318e7592028a6c",
-    "language": "en",
+    "url": "/review/downloads/019-playable2_20260927021136_x3i163-it.zip",
+    "filename": "019-playable2_20260927021136_x3i163-it.zip",
+    "bytes": 328964,
+    "sha256": "9bff84e8eb8b5f81ce0cccc9c5e440c0c9d51696b28339f6025d87ea74c7da59",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/19-playable2_20260927021136_x3i163.zip",
-        "filename": "19-playable2_20260927021136_x3i163.zip",
-        "bytes": 305181,
-        "files": 6,
-        "sha256": "3e53bd02e049ec9b2c1b60de9e0a9d9843c508ed3661dcdc51318e7592028a6c",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/19-Cube-Physics-Italian.zip",
-        "localUrl": "./downloads/batch1-it/19-Cube-Physics-Italian.zip",
-        "filename": "19-Cube-Physics-Italian.zip",
-        "bytes": 328966,
-        "files": 9,
-        "sha256": "b08708d3a2ecef81503a7716ab96481b624b14bef42d44f4d672201f2120c2df",
+        "url": "/review/downloads/019-playable2_20260927021136_x3i163-it.zip",
+        "filename": "019-playable2_20260927021136_x3i163-it.zip",
+        "bytes": 328964,
+        "sha256": "9bff84e8eb8b5f81ce0cccc9c5e440c0c9d51696b28339f6025d87ea74c7da59",
         "language": "it",
         "format": "template-v1"
       }
     }
-  },
-  "playable2_20260927021201_7etgko": {
-    "url": "/playablebatch1/downloads/20-playable2_20260927021201_7etgko.zip",
-    "filename": "20-playable2_20260927021201_7etgko.zip",
-    "bytes": 909373,
-    "files": 12,
-    "sha256": "fd08e23deb12fae17f5e91465b82cfc21b9008c550a31bf275de358f8b7b0ff5"
   },
   "playable2_20260928023148_i47u62": {
-    "url": "/playablebatch1/downloads/21-playable2_20260928023148_i47u62.zip",
-    "filename": "21-playable2_20260928023148_i47u62.zip",
-    "bytes": 1399768,
-    "files": 9,
-    "sha256": "9d8c050617c87ad14e0c646916319705e71bb5267200e593d4073ab67cff775f"
-  },
-  "playable2_20260928023148_kiq9wu": {
-    "url": "/playablebatch1/downloads/22-playable2_20260928023148_kiq9wu.zip",
-    "filename": "22-playable2_20260928023148_kiq9wu.zip",
-    "bytes": 309917,
-    "files": 11,
-    "sha256": "43d8b0ff970a3646a088321a2475df40b50ca8f191b118afc87fbad6981acc74"
-  },
-  "playable2_20260928024159_iasubp": {
-    "url": "/playablebatch1/downloads/23-playable2_20260928024159_iasubp.zip",
-    "filename": "23-playable2_20260928024159_iasubp.zip",
-    "bytes": 198395,
-    "files": 9,
-    "sha256": "fd02c1d0cc35c345e8ae83c0944050611d996e75085eb6c37d9a321e3a2e9dfc"
-  },
-  "playable2_20260928024549_3bsc4d": {
-    "url": "/playablebatch1/downloads/24-playable2_20260928024549_3bsc4d.zip",
-    "filename": "24-playable2_20260928024549_3bsc4d.zip",
-    "bytes": 344297,
-    "files": 9,
-    "sha256": "77a93e830c9b7546e35770ed1306ef533c7b19adffa8d6945ddd408379137d8a",
-    "language": "en",
+    "url": "/review/downloads/021-playable2_20260928023148_i47u62-it.zip",
+    "filename": "021-playable2_20260928023148_i47u62-it.zip",
+    "bytes": 1325562,
+    "sha256": "5f36a9d84464c7871c3d61d78cc7c779d6ef39ca8b7b7343535a87bacd82bdbe",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/24-playable2_20260928024549_3bsc4d.zip",
-        "filename": "24-playable2_20260928024549_3bsc4d.zip",
-        "bytes": 344297,
-        "files": 9,
-        "sha256": "77a93e830c9b7546e35770ed1306ef533c7b19adffa8d6945ddd408379137d8a",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/24-Phone-Charging-Italian.zip",
-        "localUrl": "./downloads/batch1-it/24-Phone-Charging-Italian.zip",
-        "filename": "24-Phone-Charging-Italian.zip",
-        "bytes": 624553,
-        "files": 11,
-        "sha256": "d84389b88f3fd559d8ee6378a3e853035d1fbaf0ccdd370bc181765ecb2bb9f0",
+        "url": "/review/downloads/021-playable2_20260928023148_i47u62-it.zip",
+        "filename": "021-playable2_20260928023148_i47u62-it.zip",
+        "bytes": 1325562,
+        "sha256": "5f36a9d84464c7871c3d61d78cc7c779d6ef39ca8b7b7343535a87bacd82bdbe",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
-  "playable2_20260928024805_31g1lw": {
-    "url": "/playablebatch1/downloads/25-playable2_20260928024805_31g1lw.zip",
-    "filename": "25-playable2_20260928024805_31g1lw.zip",
-    "bytes": 248328,
-    "files": 8,
-    "sha256": "df5102b04711286c59c83e1023133aea8a6e5a83956f958ff0926aa3ad9893af"
-  },
-  "playable2_20260928024950_5wf6st": {
-    "url": "/playablebatch1/downloads/26-playable2_20260928024950_5wf6st.zip",
-    "filename": "26-playable2_20260928024950_5wf6st.zip",
-    "bytes": 402628,
-    "files": 6,
-    "sha256": "2167d268c3b6ba12ea2b1884ad61dd085a06b01dd51a937558afcbe07bec1b64"
-  },
-  "playable2_20260928025305_2wpf3o": {
-    "url": "/playablebatch1/downloads/27-playable2_20260928025305_2wpf3o.zip",
-    "filename": "27-playable2_20260928025305_2wpf3o.zip",
-    "bytes": 468317,
-    "files": 10,
-    "sha256": "4b1150aa2d2dd2d6129743a46c54ef5403de36de40a448a0fd0026e8610d824c"
-  },
-  "playable2_20260928025330_g1w5ss": {
-    "url": "/playablebatch1/downloads/28-playable2_20260928025330_g1w5ss.zip",
-    "filename": "28-playable2_20260928025330_g1w5ss.zip",
-    "bytes": 303084,
-    "files": 6,
-    "sha256": "9875d93b978006d160373159ae3304b8dda81a099b2cde952f96de068446ec8a"
-  },
-  "playable2_20260928025635_idnu2k": {
-    "url": "/playablebatch1/downloads/29-playable2_20260928025635_idnu2k.zip",
-    "filename": "29-playable2_20260928025635_idnu2k.zip",
-    "bytes": 337557,
-    "files": 10,
-    "sha256": "7a65c6768190abed0ebbe7c385b9a8e3b9e0a256091a586c8b03bb55c82ce139"
-  },
-  "playable2_20260928030116_67pobm": {
-    "url": "/playablebatch1/downloads/30-playable2_20260928030116_67pobm.zip",
-    "filename": "30-playable2_20260928030116_67pobm.zip",
-    "bytes": 1082409,
-    "files": 20,
-    "sha256": "4112fba913895003d9bf43930856a7be0aa903ad4c6060efe0c6b3ceda0430c6"
-  },
-  "playable2_20260928030211_tdjer2": {
-    "url": "/playablebatch1/downloads/31-playable2_20260928030211_tdjer2.zip",
-    "filename": "31-playable2_20260928030211_tdjer2.zip",
-    "bytes": 229572,
-    "files": 7,
-    "sha256": "eab4d991c45ef47215a613b2a53666013ea7fab860ada7fd6b4848cecd25ae2e",
-    "language": "en",
+  "playable2_20260928023148_kiq9wu": {
+    "url": "/review/downloads/022-playable2_20260928023148_kiq9wu-it.zip",
+    "filename": "022-playable2_20260928023148_kiq9wu-it.zip",
+    "bytes": 549628,
+    "sha256": "a693e8d8842d38203543ec25eb59bccd6ccff39bd687a22d2ce309787ac6f345",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/31-playable2_20260928030211_tdjer2.zip",
-        "filename": "31-playable2_20260928030211_tdjer2.zip",
-        "bytes": 229572,
-        "files": 7,
-        "sha256": "eab4d991c45ef47215a613b2a53666013ea7fab860ada7fd6b4848cecd25ae2e",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/31-Particle-Art-Creator-Italian.zip",
-        "localUrl": "./downloads/batch1-it/31-Particle-Art-Creator-Italian.zip",
-        "filename": "31-Particle-Art-Creator-Italian.zip",
-        "bytes": 207982,
-        "files": 8,
-        "sha256": "5b9b34e916271497a7b6a9247b90c610a143f3450babd878c40ae4f1bb466c16",
+        "url": "/review/downloads/022-playable2_20260928023148_kiq9wu-it.zip",
+        "filename": "022-playable2_20260928023148_kiq9wu-it.zip",
+        "bytes": 549628,
+        "sha256": "a693e8d8842d38203543ec25eb59bccd6ccff39bd687a22d2ce309787ac6f345",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "playable2_20260928024159_iasubp": {
+    "url": "/review/downloads/023-playable2_20260928024159_iasubp-it.zip",
+    "filename": "023-playable2_20260928024159_iasubp-it.zip",
+    "bytes": 1137667,
+    "sha256": "1a5180ed6b535cd3df461bc9e01d281f85d23c1e84cb1c66cffa3a429a5c4b9f",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/023-playable2_20260928024159_iasubp-it.zip",
+        "filename": "023-playable2_20260928024159_iasubp-it.zip",
+        "bytes": 1137667,
+        "sha256": "1a5180ed6b535cd3df461bc9e01d281f85d23c1e84cb1c66cffa3a429a5c4b9f",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "playable2_20260928024549_3bsc4d": {
+    "url": "/review/downloads/024-playable2_20260928024549_3bsc4d-it.zip",
+    "filename": "024-playable2_20260928024549_3bsc4d-it.zip",
+    "bytes": 624551,
+    "sha256": "5426f5c8667d47444ea0b5d61c1c97345aa28f2700f3cab918de7b0c40e8b252",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/024-playable2_20260928024549_3bsc4d-it.zip",
+        "filename": "024-playable2_20260928024549_3bsc4d-it.zip",
+        "bytes": 624551,
+        "sha256": "5426f5c8667d47444ea0b5d61c1c97345aa28f2700f3cab918de7b0c40e8b252",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "playable2_20260928030211_tdjer2": {
+    "url": "/review/downloads/031-playable2_20260928030211_tdjer2-it.zip",
+    "filename": "031-playable2_20260928030211_tdjer2-it.zip",
+    "bytes": 207981,
+    "sha256": "9b929f6e6f540643581768de263eb8fc90f9fee922d74a42f2eb47384e054c47",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/031-playable2_20260928030211_tdjer2-it.zip",
+        "filename": "031-playable2_20260928030211_tdjer2-it.zip",
+        "bytes": 207981,
+        "sha256": "9b929f6e6f540643581768de263eb8fc90f9fee922d74a42f2eb47384e054c47",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable2_20260928030642_uthymy": {
-    "url": "/playablebatch1/downloads/32-playable2_20260928030642_uthymy.zip",
-    "filename": "32-playable2_20260928030642_uthymy.zip",
-    "bytes": 510871,
-    "files": 10,
-    "sha256": "26d5a597a320a805606c289437e809587f8c640c60164685b6cfbd6d688488ec",
-    "language": "en",
+    "url": "/review/downloads/032-playable2_20260928030642_uthymy-it.zip",
+    "filename": "032-playable2_20260928030642_uthymy-it.zip",
+    "bytes": 471224,
+    "sha256": "a5484bbcef0ffcf7244d1678db147bd221ecb01e3e3502c809c3aa01e3092857",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/32-playable2_20260928030642_uthymy.zip",
-        "filename": "32-playable2_20260928030642_uthymy.zip",
-        "bytes": 510871,
-        "files": 10,
-        "sha256": "26d5a597a320a805606c289437e809587f8c640c60164685b6cfbd6d688488ec",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/32-Fruit-Peeler-Challenge-Italian.zip",
-        "localUrl": "./downloads/batch1-it/32-Fruit-Peeler-Challenge-Italian.zip",
-        "filename": "32-Fruit-Peeler-Challenge-Italian.zip",
-        "bytes": 471227,
-        "files": 11,
-        "sha256": "4603ccee9244bf5c47be87dac44a7757a4c283726a53d358b54663075f109772",
+        "url": "/review/downloads/032-playable2_20260928030642_uthymy-it.zip",
+        "filename": "032-playable2_20260928030642_uthymy-it.zip",
+        "bytes": 471224,
+        "sha256": "a5484bbcef0ffcf7244d1678db147bd221ecb01e3e3502c809c3aa01e3092857",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable2_20260928030932_n6urd6": {
-    "url": "/playablebatch1/downloads/33-playable2_20260928030932_n6urd6.zip",
-    "filename": "33-playable2_20260928030932_n6urd6.zip",
-    "bytes": 392920,
-    "files": 8,
-    "sha256": "386f2e2c83659ae8a7f561be5002e7f29467a8f749e67fc24e2a6d24156068a7",
-    "language": "en",
+    "url": "/review/downloads/033-playable2_20260928030932_n6urd6-it.zip",
+    "filename": "033-playable2_20260928030932_n6urd6-it.zip",
+    "bytes": 611855,
+    "sha256": "b5a6bf5f9604fb85640bbf6d45a6c38e287efbe83deb028417a668a58541e1c8",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/33-playable2_20260928030932_n6urd6.zip",
-        "filename": "33-playable2_20260928030932_n6urd6.zip",
-        "bytes": 392920,
-        "files": 8,
-        "sha256": "386f2e2c83659ae8a7f561be5002e7f29467a8f749e67fc24e2a6d24156068a7",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/33-Fishing-Net-Slice-Italian.zip",
-        "localUrl": "./downloads/batch1-it/33-Fishing-Net-Slice-Italian.zip",
-        "filename": "33-Fishing-Net-Slice-Italian.zip",
+        "url": "/review/downloads/033-playable2_20260928030932_n6urd6-it.zip",
+        "filename": "033-playable2_20260928030932_n6urd6-it.zip",
         "bytes": 611855,
-        "files": 9,
-        "sha256": "d552e103fdab1ec0227cdc29a2724652baeb8ea72540fcf85b4b120e78b25530",
+        "sha256": "b5a6bf5f9604fb85640bbf6d45a6c38e287efbe83deb028417a668a58541e1c8",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
-  "playable2_20260928031234_805376": {
-    "url": "/playablebatch1/downloads/34-playable2_20260928031234_805376.zip",
-    "filename": "34-playable2_20260928031234_805376.zip",
-    "bytes": 241268,
-    "files": 12,
-    "sha256": "38625f7a236182a56c32a68fab9835f2fe0521f4280bfc43b3d21f23917a97e2"
-  },
   "playable2_20260928031559_rckaf4": {
-    "url": "/playablebatch1/downloads/35-playable2_20260928031559_rckaf4.zip",
-    "filename": "35-playable2_20260928031559_rckaf4.zip",
-    "bytes": 469245,
-    "files": 9,
-    "sha256": "ae49ad28ab4d093c51569a9cb022f747a8159e6e6a8927aaa305dc00abe1274c",
-    "language": "en",
+    "url": "/review/downloads/035-playable2_20260928031559_rckaf4-it.zip",
+    "filename": "035-playable2_20260928031559_rckaf4-it.zip",
+    "bytes": 382150,
+    "sha256": "75cbe9bf04de99a20a769ea3e8be69566fa2b93c127c3a305a8a26784343f9cc",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/35-playable2_20260928031559_rckaf4.zip",
-        "filename": "35-playable2_20260928031559_rckaf4.zip",
-        "bytes": 469245,
-        "files": 9,
-        "sha256": "ae49ad28ab4d093c51569a9cb022f747a8159e6e6a8927aaa305dc00abe1274c",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/35-Piano-Tiles-Rhythm-Game-Italian.zip",
-        "localUrl": "./downloads/batch1-it/35-Piano-Tiles-Rhythm-Game-Italian.zip",
-        "filename": "35-Piano-Tiles-Rhythm-Game-Italian.zip",
-        "bytes": 382152,
-        "files": 10,
-        "sha256": "75f6022874466059c98c2e0e424487a6cad697a1c9ad9e4330b5cae735828626",
+        "url": "/review/downloads/035-playable2_20260928031559_rckaf4-it.zip",
+        "filename": "035-playable2_20260928031559_rckaf4-it.zip",
+        "bytes": 382150,
+        "sha256": "75cbe9bf04de99a20a769ea3e8be69566fa2b93c127c3a305a8a26784343f9cc",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable2_20260928031734_t68did": {
-    "url": "/playablebatch1/downloads/36-playable2_20260928031734_t68did.zip",
-    "filename": "36-playable2_20260928031734_t68did.zip",
-    "bytes": 410185,
-    "files": 8,
-    "sha256": "c1be329c154ee72e81d957d3986c7242a9aa410ff323abaee170e59555719aac",
-    "language": "en",
+    "url": "/review/downloads/036-playable2_20260928031734_t68did-it.zip",
+    "filename": "036-playable2_20260928031734_t68did-it.zip",
+    "bytes": 308991,
+    "sha256": "657f883cf6f80423353978cd8170c957de0dbce3f004551fec00e249cff85b3c",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/36-playable2_20260928031734_t68did.zip",
-        "filename": "36-playable2_20260928031734_t68did.zip",
-        "bytes": 410185,
-        "files": 8,
-        "sha256": "c1be329c154ee72e81d957d3986c7242a9aa410ff323abaee170e59555719aac",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/36-Underwater-Breath-Hold-Italian.zip",
-        "localUrl": "./downloads/batch1-it/36-Underwater-Breath-Hold-Italian.zip",
-        "filename": "36-Underwater-Breath-Hold-Italian.zip",
-        "bytes": 308993,
-        "files": 9,
-        "sha256": "3301dfac523e987d8f14e938f41c30b9046e04a51821ac67d3191280f21e0cac",
+        "url": "/review/downloads/036-playable2_20260928031734_t68did-it.zip",
+        "filename": "036-playable2_20260928031734_t68did-it.zip",
+        "bytes": 308991,
+        "sha256": "657f883cf6f80423353978cd8170c957de0dbce3f004551fec00e249cff85b3c",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
-  "playable2_20261001225611_9hp79k": {
-    "url": "/playablebatch1/downloads/37-playable2_20261001225611_9hp79k.zip",
-    "filename": "37-playable2_20261001225611_9hp79k.zip",
-    "bytes": 292885,
-    "files": 7,
-    "sha256": "85322f011951185339278d12e553f70b08acda15d0ae272e8e052e333578b8bf"
-  },
-  "playable2_20261001225611_hg6unh": {
-    "url": "/playablebatch1/downloads/38-playable2_20261001225611_hg6unh.zip",
-    "filename": "38-playable2_20261001225611_hg6unh.zip",
-    "bytes": 372487,
-    "files": 9,
-    "sha256": "1cb19394bfec8759108a1808328158a3903191eb192eb96cb19960b30dec44c5"
-  },
-  "playable2_20261001225611_gjmtbw": {
-    "url": "/playablebatch1/downloads/39-playable2_20261001225611_gjmtbw.zip",
-    "filename": "39-playable2_20261001225611_gjmtbw.zip",
-    "bytes": 494597,
-    "files": 7,
-    "sha256": "12caa11dc78ea62af4d34c82c01dd6782c354fcb8f2556efc56c82784dad8239"
-  },
   "playable2_20261001225611_zgfls0": {
-    "url": "/playablebatch1/downloads/40-playable2_20261001225611_zgfls0.zip",
-    "filename": "40-playable2_20261001225611_zgfls0.zip",
-    "bytes": 283605,
-    "files": 8,
-    "sha256": "c82dc71eb28112b9d117ab8f81d3bc56aaa382169234b0206b6f7019a18696d5",
-    "language": "en",
+    "url": "/review/downloads/040-playable2_20261001225611_zgfls0-it.zip",
+    "filename": "040-playable2_20261001225611_zgfls0-it.zip",
+    "bytes": 302201,
+    "sha256": "7717939183f02a2ddf8d98263739239570dbd8408ebb05cb8fb1dc66617bf17d",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/40-playable2_20261001225611_zgfls0.zip",
-        "filename": "40-playable2_20261001225611_zgfls0.zip",
-        "bytes": 283605,
-        "files": 8,
-        "sha256": "c82dc71eb28112b9d117ab8f81d3bc56aaa382169234b0206b6f7019a18696d5",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/40-Pixel-Sandbox-Italian.zip",
-        "localUrl": "./downloads/batch1-it/40-Pixel-Sandbox-Italian.zip",
-        "filename": "40-Pixel-Sandbox-Italian.zip",
-        "bytes": 302211,
-        "files": 9,
-        "sha256": "27f438de536096b9d66a0551ad12588d79b8eddf6ba31af5a6e188bc0ad3ca5e",
+        "url": "/review/downloads/040-playable2_20261001225611_zgfls0-it.zip",
+        "filename": "040-playable2_20261001225611_zgfls0-it.zip",
+        "bytes": 302201,
+        "sha256": "7717939183f02a2ddf8d98263739239570dbd8408ebb05cb8fb1dc66617bf17d",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable2_20261001225611_23t98b": {
-    "url": "/playablebatch1/downloads/41-playable2_20261001225611_23t98b.zip",
-    "filename": "41-playable2_20261001225611_23t98b.zip",
-    "bytes": 334971,
-    "files": 7,
-    "sha256": "a16bf65c904ec557e088e77334696dd1d2ac08c59d44e58035927c45ea2efb26",
-    "language": "en",
+    "url": "/review/downloads/041-playable2_20261001225611_23t98b-it.zip",
+    "filename": "041-playable2_20261001225611_23t98b-it.zip",
+    "bytes": 273488,
+    "sha256": "abbf7ab655eacd61f09aa62e2e57199e9f49c5439b5324f056d5e2dddf6687fc",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/41-playable2_20261001225611_23t98b.zip",
-        "filename": "41-playable2_20261001225611_23t98b.zip",
-        "bytes": 334971,
-        "files": 7,
-        "sha256": "a16bf65c904ec557e088e77334696dd1d2ac08c59d44e58035927c45ea2efb26",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/41-Text-Your-Ex-Italian.zip",
-        "localUrl": "./downloads/batch1-it/41-Text-Your-Ex-Italian.zip",
-        "filename": "41-Text-Your-Ex-Italian.zip",
-        "bytes": 273491,
-        "files": 10,
-        "sha256": "d4f39c4eff6acb722f2175654ffe10d9b41fc77a945aede32bcb980cc1bd19c0",
+        "url": "/review/downloads/041-playable2_20261001225611_23t98b-it.zip",
+        "filename": "041-playable2_20261001225611_23t98b-it.zip",
+        "bytes": 273488,
+        "sha256": "abbf7ab655eacd61f09aa62e2e57199e9f49c5439b5324f056d5e2dddf6687fc",
         "language": "it",
         "format": "template-v1"
       }
     }
-  },
-  "playable2_20261001225611_bz1ptc": {
-    "url": "/playablebatch1/downloads/42-playable2_20261001225611_bz1ptc.zip",
-    "filename": "42-playable2_20261001225611_bz1ptc.zip",
-    "bytes": 922747,
-    "files": 10,
-    "sha256": "100f132aafd519205d7470a3efb766c3aec1b132a81affb6c491bb13b9fa7449"
-  },
-  "playable2_20261001225611_0e3wo5": {
-    "url": "/playablebatch1/downloads/43-playable2_20261001225611_0e3wo5.zip",
-    "filename": "43-playable2_20261001225611_0e3wo5.zip",
-    "bytes": 776006,
-    "files": 20,
-    "sha256": "9b2a2ba4428e062ff6688ff80a521a3cfbe839fabda604bc5a2e9c4c1cc4a8d0"
   },
   "playable2_20261001225611_9its9h": {
-    "url": "/playablebatch1/downloads/44-playable2_20261001225611_9its9h.zip",
-    "filename": "44-playable2_20261001225611_9its9h.zip",
-    "bytes": 780103,
-    "files": 11,
-    "sha256": "61ef90805956f85e7ccdc8482664e40626c77a4c72e4231b91abbc0649baffac"
+    "url": "/review/downloads/044-playable2_20261001225611_9its9h-it.zip",
+    "filename": "044-playable2_20261001225611_9its9h-it.zip",
+    "bytes": 1452330,
+    "sha256": "76cb8bbc8ffa82c48692d3e3014653905d8d4d4e7a245e899ed01c9c531af4b4",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/044-playable2_20261001225611_9its9h-it.zip",
+        "filename": "044-playable2_20261001225611_9its9h-it.zip",
+        "bytes": 1452330,
+        "sha256": "76cb8bbc8ffa82c48692d3e3014653905d8d4d4e7a245e899ed01c9c531af4b4",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
   },
   "playable2_20261001225821_af5uee": {
-    "url": "/playablebatch1/downloads/45-playable2_20261001225821_af5uee.zip",
-    "filename": "45-playable2_20261001225821_af5uee.zip",
-    "bytes": 1270986,
-    "files": 10,
-    "sha256": "980bc3782e38ad6e81ebf6185421226c53a66524a8581491bbe5f366c70870ce",
-    "language": "en",
+    "url": "/review/downloads/045-playable2_20261001225821_af5uee-it.zip",
+    "filename": "045-playable2_20261001225821_af5uee-it.zip",
+    "bytes": 3078555,
+    "sha256": "0abcbd84fa74b6fcc3bc805a16a9df5550b123cfaaded455b275a2e751de5bab",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/45-playable2_20261001225821_af5uee.zip",
-        "filename": "45-playable2_20261001225821_af5uee.zip",
-        "bytes": 1270986,
-        "files": 10,
-        "sha256": "980bc3782e38ad6e81ebf6185421226c53a66524a8581491bbe5f366c70870ce",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/45-Draw-a-Star-Italian-Fixed.zip",
-        "localUrl": "./downloads/batch1-it/45-Draw-a-Star-Italian-Fixed.zip",
-        "filename": "45-Draw-a-Star-Italian-Fixed.zip",
-        "bytes": 3078657,
-        "files": 11,
-        "sha256": "cf7343decd7e166e77dbe3a6deb51b8aec014757fd9789af6e73e678707fe74e",
+        "url": "/review/downloads/045-playable2_20261001225821_af5uee-it.zip",
+        "filename": "045-playable2_20261001225821_af5uee-it.zip",
+        "bytes": 3078555,
+        "sha256": "0abcbd84fa74b6fcc3bc805a16a9df5550b123cfaaded455b275a2e751de5bab",
         "language": "it",
         "format": "template-v1"
       }
     }
-  },
-  "playable2_20261001225836_jx30zt": {
-    "url": "/playablebatch1/downloads/46-playable2_20261001225836_jx30zt.zip",
-    "filename": "46-playable2_20261001225836_jx30zt.zip",
-    "bytes": 301726,
-    "files": 9,
-    "sha256": "af78a97956d20303848706b64d9d728293b89f01e375c56e8dfbfc74f7fa6370"
   },
   "playable2_20261001225842_2d0kul": {
-    "url": "/playablebatch1/downloads/47-playable2_20261001225842_2d0kul.zip",
-    "filename": "47-playable2_20261001225842_2d0kul.zip",
-    "bytes": 3990562,
-    "files": 8,
-    "sha256": "51ea6d088e67aa4d87aeb6b42a31185051c074729f512c728605c94e427a217c",
-    "language": "en",
+    "url": "/review/downloads/047-playable2_20261001225842_2d0kul-it.zip",
+    "filename": "047-playable2_20261001225842_2d0kul-it.zip",
+    "bytes": 4622687,
+    "sha256": "e03524a2ea9bf097a3f57d4aec3d7ed09a7d203a462f78e91adab5e40c3b62b4",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/47-playable2_20261001225842_2d0kul.zip",
-        "filename": "47-playable2_20261001225842_2d0kul.zip",
-        "bytes": 3990562,
-        "files": 8,
-        "sha256": "51ea6d088e67aa4d87aeb6b42a31185051c074729f512c728605c94e427a217c",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/47-Drag-Toy-Italian.zip",
-        "localUrl": "./downloads/batch1-it/47-Drag-Toy-Italian.zip",
-        "filename": "47-Drag-Toy-Italian.zip",
-        "bytes": 4622689,
-        "files": 9,
-        "sha256": "46be65ac70efee31f9bbc14f848eff3cd9d19e1b08dcbe48b7e79b0b5c33608d",
+        "url": "/review/downloads/047-playable2_20261001225842_2d0kul-it.zip",
+        "filename": "047-playable2_20261001225842_2d0kul-it.zip",
+        "bytes": 4622687,
+        "sha256": "e03524a2ea9bf097a3f57d4aec3d7ed09a7d203a462f78e91adab5e40c3b62b4",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
-  "playable2_20261001225926_ibkv62": {
-    "url": "/playablebatch1/downloads/48-playable2_20261001225926_ibkv62.zip",
-    "filename": "48-playable2_20261001225926_ibkv62.zip",
-    "bytes": 72381,
-    "files": 6,
-    "sha256": "3d316890688cf492d36a0bf9b4243237e7b79607ace61d9501c869737dff56c2"
-  },
-  "playable2_20261001225941_zi6jj7": {
-    "url": "/playablebatch1/downloads/49-playable2_20261001225941_zi6jj7.zip",
-    "filename": "49-playable2_20261001225941_zi6jj7.zip",
-    "bytes": 333927,
-    "files": 7,
-    "sha256": "db004a1a505ead04aeb5d500bdedc6f9866c555303088329e3644fc158bee3f2"
-  },
   "playable2_20261001230001_ag49cj": {
-    "url": "/playablebatch1/downloads/50-playable2_20261001230001_ag49cj.zip",
-    "filename": "50-playable2_20261001230001_ag49cj.zip",
-    "bytes": 531302,
-    "files": 11,
-    "sha256": "180b00747d5462c71ba3443f4636a9df4bde1d3cee1d0240f1c1e2dbcd922169"
-  },
-  "playable2_20261001230052_xrken6_57b": {
-    "url": "/playablebatch1/downloads/51-playable2_20261001230052_xrken6_57b.zip",
-    "filename": "51-playable2_20261001230052_xrken6_57b.zip",
-    "bytes": 172132,
-    "files": 13,
-    "sha256": "a4a63be87d4b7cfb49463b8fef039f05b473707ecacb097c08bfd1ea751ebea4",
-    "language": "en",
+    "url": "/review/downloads/Illumina%20la%20notte.zip",
+    "filename": "Illumina la notte.zip",
+    "bytes": 2227994,
+    "sha256": "18dffea391f8116ebc80f8926e429948519899707604139ccfa6cf2b2cb3c7b3",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/51-playable2_20261001230052_xrken6_57b.zip",
-        "filename": "51-playable2_20261001230052_xrken6_57b.zip",
-        "bytes": 172132,
-        "files": 13,
-        "sha256": "a4a63be87d4b7cfb49463b8fef039f05b473707ecacb097c08bfd1ea751ebea4",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/51-Creature-Sandbox-top-down-Italian.zip",
-        "localUrl": "./downloads/batch1-it/51-Creature-Sandbox-top-down-Italian.zip",
-        "filename": "51-Creature-Sandbox-top-down-Italian.zip",
-        "bytes": 383590,
-        "files": 12,
-        "sha256": "408bc812cf9fb7ecd61ec30a9e6fa26459ddf858972dcb4ad8a5ab15659544f1",
+        "url": "/review/downloads/Illumina%20la%20notte.zip",
+        "filename": "Illumina la notte.zip",
+        "bytes": 2227994,
+        "sha256": "18dffea391f8116ebc80f8926e429948519899707604139ccfa6cf2b2cb3c7b3",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "playable2_20261001230052_xrken6_57b": {
+    "url": "/review/downloads/051-playable2_20261001230052_xrken6b-it.zip",
+    "filename": "051-playable2_20261001230052_xrken6b-it.zip",
+    "bytes": 383424,
+    "sha256": "971930d44145a077435d7195673272701254e5bdd65fe1055d3673811641f102",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/051-playable2_20261001230052_xrken6b-it.zip",
+        "filename": "051-playable2_20261001230052_xrken6b-it.zip",
+        "bytes": 383424,
+        "sha256": "971930d44145a077435d7195673272701254e5bdd65fe1055d3673811641f102",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable2_20261001230112_0ivocb": {
-    "url": "/playablebatch1/downloads/52-playable2_20261001230112_0ivocb.zip",
-    "filename": "52-playable2_20261001230112_0ivocb.zip",
-    "bytes": 291956,
-    "files": 11,
-    "sha256": "7727652b52d3743ca32a0573384a1a0596016ffabb9dd4b4d4c407fd26d5221f"
-  },
-  "playable2_20261001230122_0sowkn": {
-    "url": "/playablebatch1/downloads/53-playable2_20261001230122_0sowkn.zip",
-    "filename": "53-playable2_20261001230122_0sowkn.zip",
-    "bytes": 315035,
-    "files": 10,
-    "sha256": "7b75423c05a3fdf399e97ca9f04eb3d2053b5b3e175c189cd847b07171ededd9",
-    "language": "en",
+    "url": "/review/downloads/Che%20creatura%20sei.zip",
+    "filename": "Che creatura sei.zip",
+    "bytes": 1749622,
+    "sha256": "f1f2826983f57ca804d64fe53266898c36b932855b2e1e1a0de219fb95112594",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/53-playable2_20261001230122_0sowkn.zip",
-        "filename": "53-playable2_20261001230122_0sowkn.zip",
-        "bytes": 315035,
-        "files": 10,
-        "sha256": "7b75423c05a3fdf399e97ca9f04eb3d2053b5b3e175c189cd847b07171ededd9",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/53-Snake-Italian.zip",
-        "localUrl": "./downloads/batch1-it/53-Snake-Italian.zip",
-        "filename": "53-Snake-Italian.zip",
-        "bytes": 594987,
-        "files": 11,
-        "sha256": "26a7b378ef88fe58f18089f07fc55a3fc19da17f3511ca8001dae2e847452992",
+        "url": "/review/downloads/Che%20creatura%20sei.zip",
+        "filename": "Che creatura sei.zip",
+        "bytes": 1749622,
+        "sha256": "f1f2826983f57ca804d64fe53266898c36b932855b2e1e1a0de219fb95112594",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
-  "playable2_20261001230212_tajqhm": {
-    "url": "/playablebatch1/downloads/54-playable2_20261001230212_tajqhm.zip",
-    "filename": "54-playable2_20261001230212_tajqhm.zip",
-    "bytes": 381120,
-    "files": 8,
-    "sha256": "4c4ab6a4545cafb93c3ecf9f57c195a88400c71bb7e7be424f38446e91b64845"
-  },
-  "playable2_20261001230222_8qptsc": {
-    "url": "/playablebatch1/downloads/55-playable2_20261001230222_8qptsc.zip",
-    "filename": "55-playable2_20261001230222_8qptsc.zip",
-    "bytes": 112891,
-    "files": 6,
-    "sha256": "78a39b6658fd516be7e8d75c5ae09d66ba8f69f0b3c3a5c0c0cff3962e14c953"
-  },
-  "playable2_20261001230332_5af21q": {
-    "url": "/playablebatch1/downloads/56-playable2_20261001230332_5af21q.zip",
-    "filename": "56-playable2_20261001230332_5af21q.zip",
-    "bytes": 489526,
-    "files": 20,
-    "sha256": "3695ad588944b9050e032dd43d6b020e842774098dd05ada88e4aca21158a2a2"
-  },
-  "playable2_20261001230352_h4uxll": {
-    "url": "/playablebatch1/downloads/57-playable2_20261001230352_h4uxll.zip",
-    "filename": "57-playable2_20261001230352_h4uxll.zip",
-    "bytes": 470066,
-    "files": 7,
-    "sha256": "b44df89da40f6bd5a360db39490f065279be640205c3578d4c7da5f7af205289",
-    "language": "en",
+  "playable2_20261001230122_0sowkn": {
+    "url": "/review/downloads/053-playable2_20261001230122_0sowkn-it.zip",
+    "filename": "053-playable2_20261001230122_0sowkn-it.zip",
+    "bytes": 594988,
+    "sha256": "4568c664d0f97fc8462157fcf0177762aa70c930c089de28cd374fc2461c54c9",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/57-playable2_20261001230352_h4uxll.zip",
-        "filename": "57-playable2_20261001230352_h4uxll.zip",
-        "bytes": 470066,
-        "files": 7,
-        "sha256": "b44df89da40f6bd5a360db39490f065279be640205c3578d4c7da5f7af205289",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/57-Twilight-Grayscale-Italian.zip",
-        "localUrl": "./downloads/batch1-it/57-Twilight-Grayscale-Italian.zip",
-        "filename": "57-Twilight-Grayscale-Italian.zip",
-        "bytes": 1261313,
-        "files": 10,
-        "sha256": "2bbc5a34342f65cff5fff4ea5a082c9cd3ed8614e40b9c4caf81b78cb5d69fdb",
+        "url": "/review/downloads/053-playable2_20261001230122_0sowkn-it.zip",
+        "filename": "053-playable2_20261001230122_0sowkn-it.zip",
+        "bytes": 594988,
+        "sha256": "4568c664d0f97fc8462157fcf0177762aa70c930c089de28cd374fc2461c54c9",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "playable2_20261001230222_8qptsc": {
+    "url": "/review/downloads/055-playable2_20261001230222_8qptsc-it.zip",
+    "filename": "055-playable2_20261001230222_8qptsc-it.zip",
+    "bytes": 207198,
+    "sha256": "ef3e5e5b7604aee1c29f3983572c5fdb6f7e98bd22e2a98b58830948f7d94e4d",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/055-playable2_20261001230222_8qptsc-it.zip",
+        "filename": "055-playable2_20261001230222_8qptsc-it.zip",
+        "bytes": 207198,
+        "sha256": "ef3e5e5b7604aee1c29f3983572c5fdb6f7e98bd22e2a98b58830948f7d94e4d",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "playable2_20261001230352_h4uxll": {
+    "url": "/review/downloads/057-playable2_20261001230352_h4uxll-it.zip",
+    "filename": "057-playable2_20261001230352_h4uxll-it.zip",
+    "bytes": 1261144,
+    "sha256": "2690b94a054471c0fa2d9ab6494ca53411c3335f6d01bfbb69a526829127fe56",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/057-playable2_20261001230352_h4uxll-it.zip",
+        "filename": "057-playable2_20261001230352_h4uxll-it.zip",
+        "bytes": 1261144,
+        "sha256": "2690b94a054471c0fa2d9ab6494ca53411c3335f6d01bfbb69a526829127fe56",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable2_20261001230412_o52e38": {
-    "url": "/playablebatch1/downloads/58-playable2_20261001230412_o52e38.zip",
-    "filename": "58-playable2_20261001230412_o52e38.zip",
-    "bytes": 346158,
-    "files": 9,
-    "sha256": "2545bc1e875320f66599be8449725ba1460b850469a7218e328a8ef5f209197c",
-    "language": "en",
+    "url": "/review/downloads/058-playable2_20261001230412_o52e38-it.zip",
+    "filename": "058-playable2_20261001230412_o52e38-it.zip",
+    "bytes": 485517,
+    "sha256": "ee39991420abf0ce3127e8c7fbb688c9dab4f771dac886de25b870cd1ced032a",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/58-playable2_20261001230412_o52e38.zip",
-        "filename": "58-playable2_20261001230412_o52e38.zip",
-        "bytes": 346158,
-        "files": 9,
-        "sha256": "2545bc1e875320f66599be8449725ba1460b850469a7218e328a8ef5f209197c",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/58-Stack-Italian.zip",
-        "localUrl": "./downloads/batch1-it/58-Stack-Italian.zip",
-        "filename": "58-Stack-Italian.zip",
-        "bytes": 485518,
-        "files": 10,
-        "sha256": "23fc1c41d155f1e13de01b11b9add1988e912e162fb13e30a41a1f22bc82d374",
+        "url": "/review/downloads/058-playable2_20261001230412_o52e38-it.zip",
+        "filename": "058-playable2_20261001230412_o52e38-it.zip",
+        "bytes": 485517,
+        "sha256": "ee39991420abf0ce3127e8c7fbb688c9dab4f771dac886de25b870cd1ced032a",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
-  "playable2_20261013020814_twgfzt": {
-    "url": "/playablebatch1/downloads/59-playable2_20261013020814_twgfzt.zip",
-    "filename": "59-playable2_20261013020814_twgfzt.zip",
-    "bytes": 154743,
-    "files": 6,
-    "sha256": "1f4ae9c0af78961d7611c09c499cefec67b902c0302a16e88c5fa9eb80d08fb6"
-  },
   "playable2_20261013020814_b973b1": {
-    "url": "/playablebatch1/downloads/60-playable2_20261013020814_b973b1.zip",
-    "filename": "60-playable2_20261013020814_b973b1.zip",
-    "bytes": 625768,
-    "files": 8,
-    "sha256": "803cfade946f87811ff4c0e9e00aedac32deaea8d15ae572aa708ce060601eb9"
-  },
-  "playable2_20261013020955_2hyyml": {
-    "url": "/playablebatch1/downloads/61-playable2_20261013020955_2hyyml.zip",
-    "filename": "61-playable2_20261013020955_2hyyml.zip",
-    "bytes": 486510,
-    "files": 13,
-    "sha256": "6a82d0473e786004de5e7409231616a8bee1ebae4f4f15b15cfffe77abde3361",
-    "language": "en",
+    "url": "/review/downloads/Parcheggio%20perfetto.zip",
+    "filename": "Parcheggio perfetto.zip",
+    "bytes": 4633385,
+    "sha256": "b47e5730b038d87fb436838ce87290c1ea63b7d9de91db1c8df4f236caf8a8ec",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/61-playable2_20261013020955_2hyyml.zip",
-        "filename": "61-playable2_20261013020955_2hyyml.zip",
-        "bytes": 486510,
-        "files": 13,
-        "sha256": "6a82d0473e786004de5e7409231616a8bee1ebae4f4f15b15cfffe77abde3361",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/61-Time-Camera-Italian.zip",
-        "localUrl": "./downloads/batch1-it/61-Time-Camera-Italian.zip",
-        "filename": "61-Time-Camera-Italian.zip",
-        "bytes": 594567,
-        "files": 14,
-        "sha256": "017e526466c75cdd813068f95c9a440ff71d853311570619d60e39fe828d0d85",
+        "url": "/review/downloads/Parcheggio%20perfetto.zip",
+        "filename": "Parcheggio perfetto.zip",
+        "bytes": 4633385,
+        "sha256": "b47e5730b038d87fb436838ce87290c1ea63b7d9de91db1c8df4f236caf8a8ec",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "playable2_20261013020955_2hyyml": {
+    "url": "/review/downloads/061-playable2_20261013020955_2hyyml-it.zip",
+    "filename": "061-playable2_20261013020955_2hyyml-it.zip",
+    "bytes": 596452,
+    "sha256": "1365b4b47a68200c35721c9ae83d3d2553a781aaf803602997dbb424a224f009",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/061-playable2_20261013020955_2hyyml-it.zip",
+        "filename": "061-playable2_20261013020955_2hyyml-it.zip",
+        "bytes": 596452,
+        "sha256": "1365b4b47a68200c35721c9ae83d3d2553a781aaf803602997dbb424a224f009",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable2_20261013021144_kzqdfu": {
-    "url": "/playablebatch1/downloads/62-playable2_20261013021144_kzqdfu.zip",
-    "filename": "62-playable2_20261013021144_kzqdfu.zip",
-    "bytes": 497517,
-    "files": 24,
-    "sha256": "4c5cd1d8c9d2914d1e975172a4b193acbe418b2760da02fde92ac0aff88831dd",
-    "language": "en",
+    "url": "/review/downloads/062-playable2_20261013021144_kzqdfu-it.zip",
+    "filename": "062-playable2_20261013021144_kzqdfu-it.zip",
+    "bytes": 880127,
+    "sha256": "675ef86f0e2e3020679481a1dd5279f27a1a1f3c5b2253bd3419e1a04de26e82",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/62-playable2_20261013021144_kzqdfu.zip",
-        "filename": "62-playable2_20261013021144_kzqdfu.zip",
-        "bytes": 497517,
-        "files": 24,
-        "sha256": "4c5cd1d8c9d2914d1e975172a4b193acbe418b2760da02fde92ac0aff88831dd",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/62-Novelty-Koi-Feeding-Italian.zip",
-        "localUrl": "./downloads/batch1-it/62-Novelty-Koi-Feeding-Italian.zip",
-        "filename": "62-Novelty-Koi-Feeding-Italian.zip",
-        "bytes": 880126,
-        "files": 25,
-        "sha256": "24c10eb860e9f0f8bc82bb614ed61128b793440dde64c60be6557d6f91e8e299",
+        "url": "/review/downloads/062-playable2_20261013021144_kzqdfu-it.zip",
+        "filename": "062-playable2_20261013021144_kzqdfu-it.zip",
+        "bytes": 880127,
+        "sha256": "675ef86f0e2e3020679481a1dd5279f27a1a1f3c5b2253bd3419e1a04de26e82",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "01_petme_9gw00a_game": {
-    "url": "/playablebatch1/downloads/63-01_petme_9gw00a_game.zip",
-    "filename": "63-01_petme_9gw00a_game.zip",
-    "bytes": 4161955,
-    "files": 14,
-    "sha256": "b04e37df4f35a4f4201c0cff512ac1b33b4a1b4c7be39434f720c04c26359179",
-    "language": "en",
+    "url": "/review/downloads/063-01_petme_9gw00a_game-it.zip",
+    "filename": "063-01_petme_9gw00a_game-it.zip",
+    "bytes": 4973398,
+    "sha256": "703b1f4e2892fa25cf544ab2763d28667c262464b58afc01f39a02b409f133b9",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/63-01_petme_9gw00a_game.zip",
-        "filename": "63-01_petme_9gw00a_game.zip",
-        "bytes": 4161955,
-        "files": 14,
-        "sha256": "b04e37df4f35a4f4201c0cff512ac1b33b4a1b4c7be39434f720c04c26359179",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/63-Pet-Me-Italian.zip",
-        "localUrl": "./downloads/batch1-it/63-Pet-Me-Italian.zip",
-        "filename": "63-Pet-Me-Italian.zip",
-        "bytes": 4973399,
-        "files": 14,
-        "sha256": "e6f92615433f8d44701dbbd7bffd0500dc7ed590a42f13405f36129885352482",
+        "url": "/review/downloads/063-01_petme_9gw00a_game-it.zip",
+        "filename": "063-01_petme_9gw00a_game-it.zip",
+        "bytes": 4973398,
+        "sha256": "703b1f4e2892fa25cf544ab2763d28667c262464b58afc01f39a02b409f133b9",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable_20260727203355_w1cgvm_game": {
-    "url": "/playablebatch1/downloads/64-playable_20260727203355_w1cgvm_game.zip",
-    "filename": "64-playable_20260727203355_w1cgvm_game.zip",
-    "bytes": 1989849,
-    "files": 14,
-    "sha256": "e5723d58caf0ab9eff9d18c2b623ea280e89977028fb201c393081af7957eb5e",
-    "language": "en",
+    "url": "/review/downloads/064-playable_20260727203355_w1cgvm-it.zip",
+    "filename": "064-playable_20260727203355_w1cgvm-it.zip",
+    "bytes": 3179880,
+    "sha256": "e16e9fdf78b2b229c58901a1ee6d8169051de92f11889d094b5a4a1b60dfffc3",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/64-playable_20260727203355_w1cgvm_game.zip",
-        "filename": "64-playable_20260727203355_w1cgvm_game.zip",
-        "bytes": 1989849,
-        "files": 14,
-        "sha256": "e5723d58caf0ab9eff9d18c2b623ea280e89977028fb201c393081af7957eb5e",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/64-Pick-a-Look-Italian.zip",
-        "localUrl": "./downloads/batch1-it/64-Pick-a-Look-Italian.zip",
-        "filename": "64-Pick-a-Look-Italian.zip",
-        "bytes": 3179884,
-        "files": 14,
-        "sha256": "a1b253e828c055081f93df395716681ac8a9d7e606f2d50ee4549ae2e9bd688d",
+        "url": "/review/downloads/064-playable_20260727203355_w1cgvm-it.zip",
+        "filename": "064-playable_20260727203355_w1cgvm-it.zip",
+        "bytes": 3179880,
+        "sha256": "e16e9fdf78b2b229c58901a1ee6d8169051de92f11889d094b5a4a1b60dfffc3",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "05c_timemachine_male_black_wall": {
-    "url": "/playablebatch1/downloads/65-05c_timemachine_male_black_wall.zip",
-    "filename": "65-05c_timemachine_male_black_wall.zip",
-    "bytes": 3416807,
-    "files": 23,
-    "sha256": "913fa08afbd24b764e4d1c2d206eafdf5960e579fd2148839943e5372bd3a361",
-    "language": "en",
+    "url": "/review/downloads/065-05c_timemachine_male_black_wall-it.zip",
+    "filename": "065-05c_timemachine_male_black_wall-it.zip",
+    "bytes": 3656927,
+    "sha256": "e4a9b6f593e1f8476c15535731bd96f0b45990c77f5c35297cfb1d01e89acc9d",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/65-05c_timemachine_male_black_wall.zip",
-        "filename": "65-05c_timemachine_male_black_wall.zip",
-        "bytes": 3416807,
-        "files": 23,
-        "sha256": "913fa08afbd24b764e4d1c2d206eafdf5960e579fd2148839943e5372bd3a361",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/65-Time-Machine-Italian.zip",
-        "localUrl": "./downloads/batch1-it/65-Time-Machine-Italian.zip",
-        "filename": "65-Time-Machine-Italian.zip",
-        "bytes": 3656926,
-        "files": 23,
-        "sha256": "033400920bfe337d9aef4501ff386b9952d505dcb23bbd65d43f6a98031a3251",
+        "url": "/review/downloads/065-05c_timemachine_male_black_wall-it.zip",
+        "filename": "065-05c_timemachine_male_black_wall-it.zip",
+        "bytes": 3656927,
+        "sha256": "e4a9b6f593e1f8476c15535731bd96f0b45990c77f5c35297cfb1d01e89acc9d",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "mianbao": {
-    "url": "/playablebatch1/downloads/66-mianbao.zip",
-    "filename": "66-mianbao.zip",
-    "bytes": 2469492,
-    "files": 14,
-    "sha256": "5e12745b28aad637aea9b8cc7527b195907f8e631aff3467f230e1af033c4281",
-    "language": "en",
+    "url": "/review/downloads/066-mianbao-it.zip",
+    "filename": "066-mianbao-it.zip",
+    "bytes": 2500390,
+    "sha256": "88da01cf33d45edc86ddf5a7f66e271584edad55feb948109c0dbedc8e35ded3",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/66-mianbao.zip",
-        "filename": "66-mianbao.zip",
-        "bytes": 2469492,
-        "files": 14,
-        "sha256": "5e12745b28aad637aea9b8cc7527b195907f8e631aff3467f230e1af033c4281",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/66-Toaster-Italian.zip",
-        "localUrl": "./downloads/batch1-it/66-Toaster-Italian.zip",
-        "filename": "66-Toaster-Italian.zip",
-        "bytes": 2501056,
-        "files": 14,
-        "sha256": "fa45e568613c271c39da1ed7490a1f1285fb26039b40ea79f28b2b2c55713dbc",
+        "url": "/review/downloads/066-mianbao-it.zip",
+        "filename": "066-mianbao-it.zip",
+        "bytes": 2500390,
+        "sha256": "88da01cf33d45edc86ddf5a7f66e271584edad55feb948109c0dbedc8e35ded3",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable_20260807211217_q9i9d6": {
-    "url": "/playablebatch1/downloads/67-playable_20260807211217_q9i9d6.zip",
-    "filename": "67-playable_20260807211217_q9i9d6.zip",
-    "bytes": 2530669,
-    "files": 16,
-    "sha256": "cc7ff66e4f1777fdb6836e170dc2faa2bf118be6c93a7a93baa9f96a0afa17a8",
-    "language": "en",
+    "url": "/review/downloads/067-playable_20260807211217_q9i9d6-it.zip",
+    "filename": "067-playable_20260807211217_q9i9d6-it.zip",
+    "bytes": 3498579,
+    "sha256": "f685613302c6b45bb890375161e5d8fade20dfa846cf12bf9cdf65375b30043c",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/67-playable_20260807211217_q9i9d6.zip",
-        "filename": "67-playable_20260807211217_q9i9d6.zip",
-        "bytes": 2530669,
-        "files": 16,
-        "sha256": "cc7ff66e4f1777fdb6836e170dc2faa2bf118be6c93a7a93baa9f96a0afa17a8",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/67-Find-Voxel-Items-q9i9d6-Italian.zip",
-        "localUrl": "./downloads/batch1-it/67-Find-Voxel-Items-q9i9d6-Italian.zip",
-        "filename": "67-Find-Voxel-Items-q9i9d6-Italian.zip",
-        "bytes": 3498581,
-        "files": 16,
-        "sha256": "b2901e88809270ee7d237869fbab02f3371ce8fc092ebf667197e1e6ae5813c6",
+        "url": "/review/downloads/067-playable_20260807211217_q9i9d6-it.zip",
+        "filename": "067-playable_20260807211217_q9i9d6-it.zip",
+        "bytes": 3498579,
+        "sha256": "f685613302c6b45bb890375161e5d8fade20dfa846cf12bf9cdf65375b30043c",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "06a_coloring_game_final": {
-    "url": "/playablebatch1/downloads/68-06a_coloring_game_final.zip",
-    "filename": "68-06a_coloring_game_final.zip",
-    "bytes": 2523947,
-    "files": 11,
-    "sha256": "31e81c897967bee23c291dc52d70a434a062a1c4a7b7067d6b41b0fcdba95b30",
-    "language": "en",
+    "url": "/review/downloads/068-06a_coloring_game_final-it.zip",
+    "filename": "068-06a_coloring_game_final-it.zip",
+    "bytes": 2604157,
+    "sha256": "dafc8fb52e7b19e53c8bc3e885e158d98313100c0e49c50fa6a90a990d852948",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/68-06a_coloring_game_final.zip",
-        "filename": "68-06a_coloring_game_final.zip",
-        "bytes": 2523947,
-        "files": 11,
-        "sha256": "31e81c897967bee23c291dc52d70a434a062a1c4a7b7067d6b41b0fcdba95b30",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/68-Color-by-Number-Italian.zip",
-        "localUrl": "./downloads/batch1-it/68-Color-by-Number-Italian.zip",
-        "filename": "68-Color-by-Number-Italian.zip",
-        "bytes": 2604159,
-        "files": 11,
-        "sha256": "17297d4fd2ac6b53df0a5617cb2fae907abcb5c7440be8a18c9a05563f2ea4db",
+        "url": "/review/downloads/068-06a_coloring_game_final-it.zip",
+        "filename": "068-06a_coloring_game_final-it.zip",
+        "bytes": 2604157,
+        "sha256": "dafc8fb52e7b19e53c8bc3e885e158d98313100c0e49c50fa6a90a990d852948",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "02e_pickalook_p8xys3_game": {
-    "url": "/playablebatch1/downloads/69-02e_pickalook_p8xys3_game.zip",
-    "filename": "69-02e_pickalook_p8xys3_game.zip",
-    "bytes": 3044225,
-    "files": 11,
-    "sha256": "ab396f5b5e3dc54e6746e1a6e07a23107058450c1a57183b48a980ff55783548",
-    "language": "en",
+    "url": "/review/downloads/069-02e_pickalook_p8xys3_game-it.zip",
+    "filename": "069-02e_pickalook_p8xys3_game-it.zip",
+    "bytes": 4533902,
+    "sha256": "d632f8fc5f5fdf66a9b72f518ed27ae640bf8655d668aba4a3bcebb043d7e300",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/69-02e_pickalook_p8xys3_game.zip",
-        "filename": "69-02e_pickalook_p8xys3_game.zip",
-        "bytes": 3044225,
-        "files": 11,
-        "sha256": "ab396f5b5e3dc54e6746e1a6e07a23107058450c1a57183b48a980ff55783548",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/69-Scratch-Reveal-Italian.zip",
-        "localUrl": "./downloads/batch1-it/69-Scratch-Reveal-Italian.zip",
-        "filename": "69-Scratch-Reveal-Italian.zip",
-        "bytes": 4533901,
-        "files": 11,
-        "sha256": "73aab4a46f4d74dce24a65339cc4be5862ec07d0ce3d0859888e157877c7ff45",
+        "url": "/review/downloads/069-02e_pickalook_p8xys3_game-it.zip",
+        "filename": "069-02e_pickalook_p8xys3_game-it.zip",
+        "bytes": 4533902,
+        "sha256": "d632f8fc5f5fdf66a9b72f518ed27ae640bf8655d668aba4a3bcebb043d7e300",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "playable_20261015220925_0pn002_game": {
-    "url": "/playablebatch1/downloads/70-playable_20261015220925_0pn002_game.zip",
-    "filename": "70-playable_20261015220925_0pn002_game.zip",
-    "bytes": 899217,
-    "files": 12,
-    "sha256": "bc136b120c6c59517921bf2fa051e2229f68019bf1c5479108af1b9645ecb463",
-    "language": "en",
+    "url": "/review/downloads/070-playable_20261015220925_0pn002-it.zip",
+    "filename": "070-playable_20261015220925_0pn002-it.zip",
+    "bytes": 1249595,
+    "sha256": "8ec0f9d0335feab23533919723a410e2859843add113c389d764de23fbeeed1d",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/70-playable_20261015220925_0pn002_game.zip",
-        "filename": "70-playable_20261015220925_0pn002_game.zip",
-        "bytes": 899217,
-        "files": 12,
-        "sha256": "bc136b120c6c59517921bf2fa051e2229f68019bf1c5479108af1b9645ecb463",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/70-Ironing-Fuse-Beads-Italian.zip",
-        "localUrl": "./downloads/batch1-it/70-Ironing-Fuse-Beads-Italian.zip",
-        "filename": "70-Ironing-Fuse-Beads-Italian.zip",
-        "bytes": 1249598,
-        "files": 12,
-        "sha256": "1dff2cad6342a8a969cb0294b36689b46099deea154c9d60598bad24b4846671",
+        "url": "/review/downloads/070-playable_20261015220925_0pn002-it.zip",
+        "filename": "070-playable_20261015220925_0pn002-it.zip",
+        "bytes": 1249595,
+        "sha256": "8ec0f9d0335feab23533919723a410e2859843add113c389d764de23fbeeed1d",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "bead_loop_20261019": {
-    "url": "/playablebatch1/downloads/71-bead_loop_20261019.zip",
-    "filename": "71-bead_loop_20261019.zip",
-    "bytes": 800876,
-    "files": 10,
-    "sha256": "905d4ec7bda2c23aeb5ed5fb6709a38781c6634836a2533089c143e181963745",
-    "language": "en",
+    "url": "/review/downloads/071-bead_loop_20261019-it.zip",
+    "filename": "071-bead_loop_20261019-it.zip",
+    "bytes": 1031088,
+    "sha256": "3ca8fdf7dbd441e11564ba19f625b8f247556307d522cb7a1e3d2e12c7cc011b",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/71-bead_loop_20261019.zip",
-        "filename": "71-bead_loop_20261019.zip",
-        "bytes": 800876,
-        "files": 10,
-        "sha256": "905d4ec7bda2c23aeb5ed5fb6709a38781c6634836a2533089c143e181963745",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/71-Bead-Loop-Italian.zip",
-        "localUrl": "./downloads/batch1-it/71-Bead-Loop-Italian.zip",
-        "filename": "71-Bead-Loop-Italian.zip",
-        "bytes": 1031090,
-        "files": 9,
-        "sha256": "7b563e1ad0b7abebbaa96f406a05a86c69c04f55c0606fd6ea7276c9df21a021",
+        "url": "/review/downloads/071-bead_loop_20261019-it.zip",
+        "filename": "071-bead_loop_20261019-it.zip",
+        "bytes": 1031088,
+        "sha256": "3ca8fdf7dbd441e11564ba19f625b8f247556307d522cb7a1e3d2e12c7cc011b",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "height_together_20261019": {
-    "url": "/playablebatch1/downloads/72-height_together_20261019.zip",
-    "filename": "72-height_together_20261019.zip",
-    "bytes": 440599,
-    "files": 9,
-    "sha256": "315decae399090edb815d7386b239b613e5ff42a5560f2477f8bfc0b27f69387",
-    "language": "en",
+    "url": "/review/downloads/072-height_together_20261019-it.zip",
+    "filename": "072-height_together_20261019-it.zip",
+    "bytes": 593894,
+    "sha256": "32a914ec1f02784eb1185b2cc92535c979aadf3a7ab00b6d6dcc1fba35dca5e7",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/72-height_together_20261019.zip",
-        "filename": "72-height_together_20261019.zip",
-        "bytes": 440599,
-        "files": 9,
-        "sha256": "315decae399090edb815d7386b239b613e5ff42a5560f2477f8bfc0b27f69387",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/72-Height-Together-Italian.zip",
-        "localUrl": "./downloads/batch1-it/72-Height-Together-Italian.zip",
-        "filename": "72-Height-Together-Italian.zip",
-        "bytes": 593895,
-        "files": 8,
-        "sha256": "ad468cfe92af8dbce4dc1d2ac260b58add822aabfa1e48648faee19128b36985",
+        "url": "/review/downloads/072-height_together_20261019-it.zip",
+        "filename": "072-height_together_20261019-it.zip",
+        "bytes": 593894,
+        "sha256": "32a914ec1f02784eb1185b2cc92535c979aadf3a7ab00b6d6dcc1fba35dca5e7",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
-  "one_life_20261020": {
-    "url": "/playablebatch1/downloads/73-one_life_20261020.zip",
-    "filename": "73-one_life_20261020.zip",
-    "bytes": 129337,
-    "files": 6,
-    "sha256": "08e854cafd8845c8e5e29927c80fd25a497fa71e0318c766680cd67e16fd3413"
-  },
-  "eh_catch_the_beat_20261020": {
-    "url": "/playablebatch1/downloads/74-eh_catch_the_beat_20261020.zip",
-    "filename": "74-eh_catch_the_beat_20261020.zip",
-    "bytes": 26561666,
-    "files": 81,
-    "sha256": "b3c0d092ec841ea38afb5cd8e85d77c59824458dfdb3f599abb6b8fb26923371"
-  },
   "eh_feed_your_friend_20261020": {
-    "url": "/playablebatch1/downloads/75-eh_feed_your_friend_20261020.zip",
-    "filename": "75-eh_feed_your_friend_20261020.zip",
-    "bytes": 935278,
-    "files": 24,
-    "sha256": "d1f90e54795d5adfb18ca1c93410faf31d972e31dda6bbd632eb578ae709a4e8"
-  },
-  "eh_hair_shave_20261020": {
-    "url": "/playablebatch1/downloads/76-eh_hair_shave_20261020.zip",
-    "filename": "76-eh_hair_shave_20261020.zip",
-    "bytes": 2192885,
-    "files": 48,
-    "sha256": "1e4fbf8b6e22cc210dac8123d6ccb72a2b79b90febeb498d313d18c80385f7da"
-  },
-  "eh_catch_the_hair_20261020": {
-    "url": "/playablebatch1/downloads/77-eh_catch_the_hair_20261020.zip",
-    "filename": "77-eh_catch_the_hair_20261020.zip",
-    "bytes": 423586,
-    "files": 16,
-    "sha256": "b401844a27b6ab6d33e59892d4faacacf4626db046124674999255aa3b44465e",
-    "language": "en",
+    "url": "/review/downloads/075-eh_feed_your_friend_20261020-it.zip",
+    "filename": "075-eh_feed_your_friend_20261020-it.zip",
+    "bytes": 2125504,
+    "sha256": "84778aa2e944fc92ce5fb8825f274d0270cb619828f104d7a719fa1e873c7bfc",
+    "language": "it",
     "format": "template-v1",
     "languages": {
-      "en": {
-        "url": "/playablebatch1/downloads/77-eh_catch_the_hair_20261020.zip",
-        "filename": "77-eh_catch_the_hair_20261020.zip",
-        "bytes": 423586,
-        "files": 16,
-        "sha256": "b401844a27b6ab6d33e59892d4faacacf4626db046124674999255aa3b44465e",
-        "language": "en",
-        "format": "template-v1"
-      },
       "it": {
-        "url": "./downloads/batch1-it/77-Catch-the-Hair-Italian.zip",
-        "localUrl": "./downloads/batch1-it/77-Catch-the-Hair-Italian.zip",
-        "filename": "77-Catch-the-Hair-Italian.zip",
-        "bytes": 883921,
-        "files": 16,
-        "sha256": "48c34e06254a3807058164deb2864f6cc8d327746c021ffba1c348d8acef0c21",
+        "url": "/review/downloads/075-eh_feed_your_friend_20261020-it.zip",
+        "filename": "075-eh_feed_your_friend_20261020-it.zip",
+        "bytes": 2125504,
+        "sha256": "84778aa2e944fc92ce5fb8825f274d0270cb619828f104d7a719fa1e873c7bfc",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "eh_hair_shave_20261020": {
+    "url": "/review/downloads/076-eh_hair_shave_20261020-it.zip",
+    "filename": "076-eh_hair_shave_20261020-it.zip",
+    "bytes": 3142768,
+    "sha256": "0494d7ce7d06c1337e166aa25e2e63bba798f6e3370665c6feb2cb57f2457157",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/076-eh_hair_shave_20261020-it.zip",
+        "filename": "076-eh_hair_shave_20261020-it.zip",
+        "bytes": 3142768,
+        "sha256": "0494d7ce7d06c1337e166aa25e2e63bba798f6e3370665c6feb2cb57f2457157",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "eh_catch_the_hair_20261020": {
+    "url": "/review/downloads/077-eh_catch_the_hair_20261020-it.zip",
+    "filename": "077-eh_catch_the_hair_20261020-it.zip",
+    "bytes": 883748,
+    "sha256": "056e71e4bb50a4a634cbbc9e5893718684b39e0a381271dbd79aa024a47a9595",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/077-eh_catch_the_hair_20261020-it.zip",
+        "filename": "077-eh_catch_the_hair_20261020-it.zip",
+        "bytes": 883748,
+        "sha256": "056e71e4bb50a4a634cbbc9e5893718684b39e0a381271dbd79aa024a47a9595",
         "language": "it",
         "format": "template-v1"
       }
     }
   },
   "eh_makeover_20261020": {
-    "url": "/playablebatch1/downloads/78-eh_makeover_20261020.zip",
-    "filename": "78-eh_makeover_20261020.zip",
-    "bytes": 3221052,
-    "files": 187,
-    "sha256": "268c281c9c7c849aa88261b11678ae74eb3e2264cdaec1ae7579a6d76dff80f4"
+    "url": "/review/downloads/078-eh_makeover_20261020-it.zip",
+    "filename": "078-eh_makeover_20261020-it.zip",
+    "bytes": 4310848,
+    "sha256": "62f777aee77ff717bbf9a8938bc5b3690b10c6e54971c49a1b708fc611346d07",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/078-eh_makeover_20261020-it.zip",
+        "filename": "078-eh_makeover_20261020-it.zip",
+        "bytes": 4310848,
+        "sha256": "62f777aee77ff717bbf9a8938bc5b3690b10c6e54971c49a1b708fc611346d07",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
   },
   "playable2_20261028202811_hz9v37": {
-    "url": "/playablebatch1/downloads/79-playable2_20261028202811_hz9v37.zip",
-    "filename": "79-playable2_20261028202811_hz9v37.zip",
-    "bytes": 213535,
-    "files": 11,
-    "sha256": "b48d5f0beec59e1184913d55702c3a92f6930fe13e1c223da82c1acc2f82dea3"
+    "url": "/review/downloads/079-playable2_20261028202811_hz9v37-it.zip",
+    "filename": "079-playable2_20261028202811_hz9v37-it.zip",
+    "bytes": 705286,
+    "sha256": "6940d21d68e03bb4aa4c83faeed6a9906cf0cac6d8850af4ec92932b62134e84",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/079-playable2_20261028202811_hz9v37-it.zip",
+        "filename": "079-playable2_20261028202811_hz9v37-it.zip",
+        "bytes": 705286,
+        "sha256": "6940d21d68e03bb4aa4c83faeed6a9906cf0cac6d8850af4ec92932b62134e84",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
   },
   "playable2_20261028202811_rf6gbi": {
-    "url": "/playablebatch1/downloads/80-playable2_20261028202811_rf6gbi.zip",
-    "filename": "80-playable2_20261028202811_rf6gbi.zip",
-    "bytes": 249443,
-    "files": 14,
-    "sha256": "c46837fdcf50cde93873bcac962375a84843444a48948836f4a44a4be7f27e4f"
+    "url": "/review/downloads/080-playable2_20261028202811_rf6gbi-it.zip",
+    "filename": "080-playable2_20261028202811_rf6gbi-it.zip",
+    "bytes": 865114,
+    "sha256": "981e49e75039ad47a3dba805d43fb412b014a935f4ff45adac7de69890b51d3b",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/080-playable2_20261028202811_rf6gbi-it.zip",
+        "filename": "080-playable2_20261028202811_rf6gbi-it.zip",
+        "bytes": 865114,
+        "sha256": "981e49e75039ad47a3dba805d43fb412b014a935f4ff45adac7de69890b51d3b",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
   },
   "playable2_20261028202811_dsl58j": {
-    "url": "/playablebatch1/downloads/81-playable2_20261028202811_dsl58j.zip",
-    "filename": "81-playable2_20261028202811_dsl58j.zip",
-    "bytes": 322859,
-    "files": 10,
-    "sha256": "3d71528a10e651bef23ed8d394ad91c67eac00bf73770a82deba94214e7593ef"
+    "url": "/review/downloads/081-playable2_20261028202811_dsl58j-it.zip",
+    "filename": "081-playable2_20261028202811_dsl58j-it.zip",
+    "bytes": 459299,
+    "sha256": "d62e8c54b3ff21739c163b9b2ca226229813d689c528f1460410206af678de1d",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/081-playable2_20261028202811_dsl58j-it.zip",
+        "filename": "081-playable2_20261028202811_dsl58j-it.zip",
+        "bytes": 459299,
+        "sha256": "d62e8c54b3ff21739c163b9b2ca226229813d689c528f1460410206af678de1d",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
   },
   "playable2_20261028202811_gia8r5": {
-    "url": "/playablebatch1/downloads/82-playable2_20261028202811_gia8r5.zip",
-    "filename": "82-playable2_20261028202811_gia8r5.zip",
-    "bytes": 171049,
-    "files": 9,
-    "sha256": "dd0630cc271a2809c33b397a7962d607ec6daa7ff57f29243cc23c85e212fe79"
+    "url": "/review/downloads/082-playable2_20261028202811_gia8r5-it.zip",
+    "filename": "082-playable2_20261028202811_gia8r5-it.zip",
+    "bytes": 212739,
+    "sha256": "e9910e9faa97039eed74511e315805ba70147ae7ce58955fc633010192e46545",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/082-playable2_20261028202811_gia8r5-it.zip",
+        "filename": "082-playable2_20261028202811_gia8r5-it.zip",
+        "bytes": 212739,
+        "sha256": "e9910e9faa97039eed74511e315805ba70147ae7ce58955fc633010192e46545",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
   },
   "playable2_20261028202811_5uuyhb": {
-    "url": "/playablebatch1/downloads/83-playable2_20261028202811_5uuyhb.zip",
-    "filename": "83-playable2_20261028202811_5uuyhb.zip",
-    "bytes": 171028,
-    "files": 10,
-    "sha256": "48c22e76cfcafbc99460dece2c06d3f6695133be91627d74bc108e3d7d666a7c"
-  },
-  "playable2_20261028202811_q0f68t": {
-    "url": "/playablebatch1/downloads/84-playable2_20261028202811_q0f68t.zip",
-    "filename": "84-playable2_20261028202811_q0f68t.zip",
-    "bytes": 694333,
-    "files": 21,
-    "sha256": "9104bf2a310d657aa8bb9f44b72a74f4c4a2b5eda93d92d6faafc2befee16935"
+    "url": "/review/downloads/083-playable2_20261028202811_5uuyhb-it.zip",
+    "filename": "083-playable2_20261028202811_5uuyhb-it.zip",
+    "bytes": 270630,
+    "sha256": "f235146fcaf3d0351dd95f0a560001a653027f333aeca42bd81ff8de0bcc9bf2",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/083-playable2_20261028202811_5uuyhb-it.zip",
+        "filename": "083-playable2_20261028202811_5uuyhb-it.zip",
+        "bytes": 270630,
+        "sha256": "f235146fcaf3d0351dd95f0a560001a653027f333aeca42bd81ff8de0bcc9bf2",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
   },
   "playable2_20261028202811_ke0xpl": {
-    "url": "/playablebatch1/downloads/85-playable2_20261028202811_ke0xpl.zip",
-    "filename": "85-playable2_20261028202811_ke0xpl.zip",
-    "bytes": 767292,
-    "files": 13,
-    "sha256": "db1b9438d5152ca1eba3d401a35c7f62daf36e29a36b9567dab481a538e0c372"
+    "url": "/review/downloads/085-playable2_20261028202811_ke0xpl-it.zip",
+    "filename": "085-playable2_20261028202811_ke0xpl-it.zip",
+    "bytes": 2080808,
+    "sha256": "2df1cc85953f1c282de8d2909043c84c0772c833816f727be833a487d7b7ba77",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/085-playable2_20261028202811_ke0xpl-it.zip",
+        "filename": "085-playable2_20261028202811_ke0xpl-it.zip",
+        "bytes": 2080808,
+        "sha256": "2df1cc85953f1c282de8d2909043c84c0772c833816f727be833a487d7b7ba77",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
   },
   "playable2_20261029183430_hxuf8g": {
-    "url": "/playablebatch1/downloads/86-playable2_20261029183430_hxuf8g.zip",
-    "filename": "86-playable2_20261029183430_hxuf8g.zip",
-    "bytes": 222816,
-    "files": 11,
-    "sha256": "e1ec5327035ceb27b9880079dd635804ea529728abe4bc768c3338db810c57f7"
+    "url": "/review/downloads/086-playable2_20261029183430_hxuf8g-it.zip",
+    "filename": "086-playable2_20261029183430_hxuf8g-it.zip",
+    "bytes": 195762,
+    "sha256": "1ec193eb7f1ad19459a7f07f9b8f741bcb3e58a8857a65cac5cf5199923becd0",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/086-playable2_20261029183430_hxuf8g-it.zip",
+        "filename": "086-playable2_20261029183430_hxuf8g-it.zip",
+        "bytes": 195762,
+        "sha256": "1ec193eb7f1ad19459a7f07f9b8f741bcb3e58a8857a65cac5cf5199923becd0",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
   },
   "playable2_20261029183430_v5avg1": {
-    "url": "/playablebatch1/downloads/87-playable2_20261029183430_v5avg1.zip",
-    "filename": "87-playable2_20261029183430_v5avg1.zip",
-    "bytes": 923042,
-    "files": 15,
-    "sha256": "7598c882d8c5b046b38b1e1c0f9a015974e0ba03d034784f9064baf25a90dcd6"
+    "url": "/review/downloads/087-playable2_20261029183430_v5avg1-it.zip",
+    "filename": "087-playable2_20261029183430_v5avg1-it.zip",
+    "bytes": 1992858,
+    "sha256": "aaf4f12238e59513cc12c41154503256754b794747ca8c26198e5f289dd38436",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/087-playable2_20261029183430_v5avg1-it.zip",
+        "filename": "087-playable2_20261029183430_v5avg1-it.zip",
+        "bytes": 1992858,
+        "sha256": "aaf4f12238e59513cc12c41154503256754b794747ca8c26198e5f289dd38436",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
   },
   "playable2_20261029183430_9mlt5d_88b": {
-    "url": "/playablebatch1/downloads/88b-playable2_20261029183430_9mlt5d_88b.zip",
-    "filename": "88b-playable2_20261029183430_9mlt5d_88b.zip",
-    "bytes": 210414,
-    "files": 13,
-    "sha256": "e5ecf0751645a80e0cbc4bcb946b8f2267e5d7c4214d7bb9a663d11c508e0861"
+    "url": "/review/downloads/88b-playable2_20261029183430_9mlt5d_88b-it.zip",
+    "filename": "88b-playable2_20261029183430_9mlt5d_88b-it.zip",
+    "bytes": 1394440,
+    "sha256": "c84cd5c5397a8de8c13b38711d6d20990b842d0fbaa546b2a9564549f202b617",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/88b-playable2_20261029183430_9mlt5d_88b-it.zip",
+        "filename": "88b-playable2_20261029183430_9mlt5d_88b-it.zip",
+        "bytes": 1394440,
+        "sha256": "c84cd5c5397a8de8c13b38711d6d20990b842d0fbaa546b2a9564549f202b617",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
   },
   "playable2_20261029183430_ctpmni": {
-    "url": "/playablebatch1/downloads/89-playable2_20261029183430_ctpmni.zip",
-    "filename": "89-playable2_20261029183430_ctpmni.zip",
-    "bytes": 369437,
-    "files": 34,
-    "sha256": "ef462923b3e8dd3ba069a402d8d9b20088e773efaf5f51516abba5c66e1f51f0"
+    "url": "/review/downloads/089-playable2_20261029183430_ctpmni-it.zip",
+    "filename": "089-playable2_20261029183430_ctpmni-it.zip",
+    "bytes": 791721,
+    "sha256": "e093affde6a18ba49a994e3d16d5499508356e1c076edba27b9043e69de1464e",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/089-playable2_20261029183430_ctpmni-it.zip",
+        "filename": "089-playable2_20261029183430_ctpmni-it.zip",
+        "bytes": 791721,
+        "sha256": "e093affde6a18ba49a994e3d16d5499508356e1c076edba27b9043e69de1464e",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
   },
   "playable2_20261029183430_cvsxhd": {
-    "url": "/playablebatch1/downloads/90-playable2_20261029183430_cvsxhd.zip",
-    "filename": "90-playable2_20261029183430_cvsxhd.zip",
-    "bytes": 178061,
-    "files": 10,
-    "sha256": "c22b519dc3791ba2bc5e17d12d6d1345981b6f5976244a1a113acb6284eb7360"
+    "url": "/review/downloads/090-playable2_20261029183430_cvsxhd-it.zip",
+    "filename": "090-playable2_20261029183430_cvsxhd-it.zip",
+    "bytes": 241334,
+    "sha256": "5a2d1c1ddbcd4327122fe1e6e80dd88382e983918448375076910222df83cb80",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/090-playable2_20261029183430_cvsxhd-it.zip",
+        "filename": "090-playable2_20261029183430_cvsxhd-it.zip",
+        "bytes": 241334,
+        "sha256": "5a2d1c1ddbcd4327122fe1e6e80dd88382e983918448375076910222df83cb80",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "playable2_20261105004109_ifgmqt": {
+    "url": "/review/downloads/091-playable2_20261105004109_ifgmqt-it.zip",
+    "filename": "091-playable2_20261105004109_ifgmqt-it.zip",
+    "bytes": 556485,
+    "sha256": "433786bcb3ef82290b8e738239e16545248c589e2056260f2f6ae72c17865e11",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/091-playable2_20261105004109_ifgmqt-it.zip",
+        "filename": "091-playable2_20261105004109_ifgmqt-it.zip",
+        "bytes": 556485,
+        "sha256": "433786bcb3ef82290b8e738239e16545248c589e2056260f2f6ae72c17865e11",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "playable2_20261106233254_un2vyl": {
+    "url": "/review/downloads/Sfreccia%20sulla%20neve.zip",
+    "filename": "Sfreccia sulla neve.zip",
+    "bytes": 408364,
+    "sha256": "a0bfa618bdae41e89dc946da9e7127d64d46b7b58aea656faff4717b2ace6b4f",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Sfreccia%20sulla%20neve.zip",
+        "filename": "Sfreccia sulla neve.zip",
+        "bytes": 408364,
+        "sha256": "a0bfa618bdae41e89dc946da9e7127d64d46b7b58aea656faff4717b2ace6b4f",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "playable2_20261106233254_5hr2uj": {
+    "url": "/review/downloads/093-playable2_20261106233254_5hr2uj-it.zip",
+    "filename": "093-playable2_20261106233254_5hr2uj-it.zip",
+    "bytes": 513089,
+    "sha256": "56545a6e0b644e8251cb729843de83c351e1e7b2f3713dd375209f7ebc86132a",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/093-playable2_20261106233254_5hr2uj-it.zip",
+        "filename": "093-playable2_20261106233254_5hr2uj-it.zip",
+        "bytes": 513089,
+        "sha256": "56545a6e0b644e8251cb729843de83c351e1e7b2f3713dd375209f7ebc86132a",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "playable2_20261106233254_pa6hu0": {
+    "url": "/review/downloads/094-playable2_20261106233254_pa6hu0-it.zip",
+    "filename": "094-playable2_20261106233254_pa6hu0-it.zip",
+    "bytes": 1476970,
+    "sha256": "225e7ab8cd7080a037a18fc3b1896c2f93cd0f602d272550680338f3aeb013f0",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/094-playable2_20261106233254_pa6hu0-it.zip",
+        "filename": "094-playable2_20261106233254_pa6hu0-it.zip",
+        "bytes": 1476970,
+        "sha256": "225e7ab8cd7080a037a18fc3b1896c2f93cd0f602d272550680338f3aeb013f0",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "playable2_20261106233254_599qyk": {
+    "url": "/review/downloads/095-playable2_20261106233254_599qyk-it.zip",
+    "filename": "095-playable2_20261106233254_599qyk-it.zip",
+    "bytes": 224932,
+    "sha256": "d4600c21910f99274bfd50143e605fb99286ed5cd484a2ee2b12c843af79625f",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/095-playable2_20261106233254_599qyk-it.zip",
+        "filename": "095-playable2_20261106233254_599qyk-it.zip",
+        "bytes": 224932,
+        "sha256": "d4600c21910f99274bfd50143e605fb99286ed5cd484a2ee2b12c843af79625f",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "playable2_20261106233254_j7lmui": {
+    "url": "/review/downloads/096-playable2_20261106233254_j7lmui-it.zip",
+    "filename": "096-playable2_20261106233254_j7lmui-it.zip",
+    "bytes": 451866,
+    "sha256": "e61a42f8bd6730fca78aeb27df92fbfbfb783c0fa310bfce65e1d9eee2e8728b",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/096-playable2_20261106233254_j7lmui-it.zip",
+        "filename": "096-playable2_20261106233254_j7lmui-it.zip",
+        "bytes": 451866,
+        "sha256": "e61a42f8bd6730fca78aeb27df92fbfbfb783c0fa310bfce65e1d9eee2e8728b",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "strand_hair_salon": {
+    "url": "/review/downloads/Crea%20il%20tuo%20look.zip",
+    "filename": "Crea il tuo look.zip",
+    "bytes": 143591,
+    "sha256": "304acc01ca0d2361b0deeb94a376f4acce971069858c562837cb7c15b34188af",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Crea%20il%20tuo%20look.zip",
+        "filename": "Crea il tuo look.zip",
+        "bytes": 143591,
+        "sha256": "304acc01ca0d2361b0deeb94a376f4acce971069858c562837cb7c15b34188af",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "multi_sport_reflex": {
+    "url": "/review/downloads/Colpisci%20al%20momento%20giusto.zip",
+    "filename": "Colpisci al momento giusto.zip",
+    "bytes": 516402,
+    "sha256": "9eb8e5c8d8412eb71beac968ca14274dbbfbdcbb37c7d22b03d7a9ebc8ec2820",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Colpisci%20al%20momento%20giusto.zip",
+        "filename": "Colpisci al momento giusto.zip",
+        "bytes": 516402,
+        "sha256": "9eb8e5c8d8412eb71beac968ca14274dbbfbdcbb37c7d22b03d7a9ebc8ec2820",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "neon_dash": {
+    "url": "/review/downloads/Salta%20nel%20neon.zip",
+    "filename": "Salta nel neon.zip",
+    "bytes": 217068,
+    "sha256": "dd383983f06fc7bf0ee0ee2ee99553ba80ecc3e46ab6d3145f256d5657d3e89b",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Salta%20nel%20neon.zip",
+        "filename": "Salta nel neon.zip",
+        "bytes": 217068,
+        "sha256": "dd383983f06fc7bf0ee0ee2ee99553ba80ecc3e46ab6d3145f256d5657d3e89b",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "tilt_etch_sketch": {
+    "url": "/review/downloads/Disegna%20inclinando.zip",
+    "filename": "Disegna inclinando.zip",
+    "bytes": 327715,
+    "sha256": "f5e6c878fa19168cd3deaa8d285a7143d1000809965eae8cca469ae641f94dc7",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Disegna%20inclinando.zip",
+        "filename": "Disegna inclinando.zip",
+        "bytes": 327715,
+        "sha256": "f5e6c878fa19168cd3deaa8d285a7143d1000809965eae8cca469ae641f94dc7",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "tilt_magic_eight": {
+    "url": "/review/downloads/Chiedi%20alla%20sfera.zip",
+    "filename": "Chiedi alla sfera.zip",
+    "bytes": 466610,
+    "sha256": "b8e7ea7374f17731dec485f4faf77a1693996bb74647e3626ed8d804640339d0",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Chiedi%20alla%20sfera.zip",
+        "filename": "Chiedi alla sfera.zip",
+        "bytes": 466610,
+        "sha256": "b8e7ea7374f17731dec485f4faf77a1693996bb74647e3626ed8d804640339d0",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "tilt_cat_jump": {
+    "url": "/review/downloads/Fai%20saltare%20il%20gatto.zip",
+    "filename": "Fai saltare il gatto.zip",
+    "bytes": 1711586,
+    "sha256": "23fbe9c1cef2134ce3a629706726dbac2bd78bc29c8b045708579bb982989e61",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Fai%20saltare%20il%20gatto.zip",
+        "filename": "Fai saltare il gatto.zip",
+        "bytes": 1711586,
+        "sha256": "23fbe9c1cef2134ce3a629706726dbac2bd78bc29c8b045708579bb982989e61",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "tilt_fortune_sticks": {
+    "url": "/review/downloads/Pesca%20la%20fortuna.zip",
+    "filename": "Pesca la fortuna.zip",
+    "bytes": 2087047,
+    "sha256": "3c6e819020961a361e364038fa9fdeb3a1e055bc411d77dec9fff41ea3ec0809",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Pesca%20la%20fortuna.zip",
+        "filename": "Pesca la fortuna.zip",
+        "bytes": 2087047,
+        "sha256": "3c6e819020961a361e364038fa9fdeb3a1e055bc411d77dec9fff41ea3ec0809",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "tilt_christmas_cabin": {
+    "url": "/review/downloads/Un%20Natale%20tranquillo.zip",
+    "filename": "Un Natale tranquillo.zip",
+    "bytes": 3502330,
+    "sha256": "76c8ac14708733226c275fa9d4b9ea978ae982f413b3333664b928302e73f8a0",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Un%20Natale%20tranquillo.zip",
+        "filename": "Un Natale tranquillo.zip",
+        "bytes": 3502330,
+        "sha256": "76c8ac14708733226c275fa9d4b9ea978ae982f413b3333664b928302e73f8a0",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "camera_meme_face": {
+    "url": "/review/downloads/Imita%20la%20faccia.zip",
+    "filename": "Imita la faccia.zip",
+    "bytes": 1251133,
+    "sha256": "9d9d498d1b035ac12b782d755f43bc16d9a90823fcf74b635b2659a75b675dbd",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Imita%20la%20faccia.zip",
+        "filename": "Imita la faccia.zip",
+        "bytes": 1251133,
+        "sha256": "9d9d498d1b035ac12b782d755f43bc16d9a90823fcf74b635b2659a75b675dbd",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "camera_photo_puzzle": {
+    "url": "/review/downloads/Ricomponi%20la%20foto.zip",
+    "filename": "Ricomponi la foto.zip",
+    "bytes": 832492,
+    "sha256": "7f6bc998ecf1898e1ee0dd57c41981d6e091d4af60cb4c61e3b89876ac81bd68",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Ricomponi%20la%20foto.zip",
+        "filename": "Ricomponi la foto.zip",
+        "bytes": 832492,
+        "sha256": "7f6bc998ecf1898e1ee0dd57c41981d6e091d4af60cb4c61e3b89876ac81bd68",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "camera_doodle_booth": {
+    "url": "/review/downloads/Scatti%20e%20scarabocchi.zip",
+    "filename": "Scatti e scarabocchi.zip",
+    "bytes": 667056,
+    "sha256": "5a0a5d63a25bbf6523bc395d4bb668c6b86789aad70288c27334637f25d8dd3c",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Scatti%20e%20scarabocchi.zip",
+        "filename": "Scatti e scarabocchi.zip",
+        "bytes": 667056,
+        "sha256": "5a0a5d63a25bbf6523bc395d4bb668c6b86789aad70288c27334637f25d8dd3c",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "mic_voice_flight": {
+    "url": "/review/downloads/Vola%20con%20la%20voce.zip",
+    "filename": "Vola con la voce.zip",
+    "bytes": 309469,
+    "sha256": "3fa11c5d1019910f41e983fc8031e6c25472ff8e9d09455cf7c8dc50a9d66b2e",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Vola%20con%20la%20voce.zip",
+        "filename": "Vola con la voce.zip",
+        "bytes": 309469,
+        "sha256": "3fa11c5d1019910f41e983fc8031e6c25472ff8e9d09455cf7c8dc50a9d66b2e",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "mic_karate_shout": {
+    "url": "/review/downloads/Urla%20e%20colpisci.zip",
+    "filename": "Urla e colpisci.zip",
+    "bytes": 1516954,
+    "sha256": "e456821b6afef0146ad02cd351c72dd0bb9111711ddb45963936f8728a2d328b",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Urla%20e%20colpisci.zip",
+        "filename": "Urla e colpisci.zip",
+        "bytes": 1516954,
+        "sha256": "e456821b6afef0146ad02cd351c72dd0bb9111711ddb45963936f8728a2d328b",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "mic_wake_puppy": {
+    "url": "/review/downloads/Sveglia%20il%20cucciolo.zip",
+    "filename": "Sveglia il cucciolo.zip",
+    "bytes": 507378,
+    "sha256": "6e0f20958fbc6d3dd02edbc397831b08be6cc61cb8589537a05569d6ba2d2772",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Sveglia%20il%20cucciolo.zip",
+        "filename": "Sveglia il cucciolo.zip",
+        "bytes": 507378,
+        "sha256": "6e0f20958fbc6d3dd02edbc397831b08be6cc61cb8589537a05569d6ba2d2772",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "mic_sugar_animals": {
+    "url": "/review/downloads/Soffia%20e%20crea.zip",
+    "filename": "Soffia e crea.zip",
+    "bytes": 751572,
+    "sha256": "1f5a9fe993fa393abe29b9780c6b302f43c5c8fcb31a3f2d050af6581ea71b2e",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Soffia%20e%20crea.zip",
+        "filename": "Soffia e crea.zip",
+        "bytes": 751572,
+        "sha256": "1f5a9fe993fa393abe29b9780c6b302f43c5c8fcb31a3f2d050af6581ea71b2e",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "mic_pixel_dino": {
+    "url": "/review/downloads/Salta%20con%20la%20voce.zip",
+    "filename": "Salta con la voce.zip",
+    "bytes": 183286,
+    "sha256": "09d563ba982a4ab47b78911f6066dce7249a6ec9e4f4271645bf57fdcc627370",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Salta%20con%20la%20voce.zip",
+        "filename": "Salta con la voce.zip",
+        "bytes": 183286,
+        "sha256": "09d563ba982a4ab47b78911f6066dce7249a6ec9e4f4271645bf57fdcc627370",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "friends_avatar_merge": {
+    "url": "/review/downloads/Unisci%20gli%20amici.zip",
+    "filename": "Unisci gli amici.zip",
+    "bytes": 849246,
+    "sha256": "1974af5505df8ceef4ab9f22a0b49fce00bf40e15e3c15d47573512ef9d1fc26",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Unisci%20gli%20amici.zip",
+        "filename": "Unisci gli amici.zip",
+        "bytes": 849246,
+        "sha256": "1974af5505df8ceef4ab9f22a0b49fce00bf40e15e3c15d47573512ef9d1fc26",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "friends_bubble_shooter": {
+    "url": "/review/downloads/Scoppia%20le%20bolle.zip",
+    "filename": "Scoppia le bolle.zip",
+    "bytes": 893209,
+    "sha256": "67083836670bf2d3cb5da269714a9f8a097355edf38590c5be30cb3968287b59",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Scoppia%20le%20bolle.zip",
+        "filename": "Scoppia le bolle.zip",
+        "bytes": 893209,
+        "sha256": "67083836670bf2d3cb5da269714a9f8a097355edf38590c5be30cb3968287b59",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "friends_billiards": {
+    "url": "/review/downloads/Biliardo%20tra%20amici.zip",
+    "filename": "Biliardo tra amici.zip",
+    "bytes": 478994,
+    "sha256": "231a34be88c6f7e1429fc8da33dcbf235dbda7f199bb9d81345460b749e55f68",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Biliardo%20tra%20amici.zip",
+        "filename": "Biliardo tra amici.zip",
+        "bytes": 478994,
+        "sha256": "231a34be88c6f7e1429fc8da33dcbf235dbda7f199bb9d81345460b749e55f68",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "friends_bowling": {
+    "url": "/review/downloads/Strike%20tra%20amici.zip",
+    "filename": "Strike tra amici.zip",
+    "bytes": 617087,
+    "sha256": "fdb9299245eaef005936a458ecf0787ecb43b114edc098dd17f43c279437505b",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Strike%20tra%20amici.zip",
+        "filename": "Strike tra amici.zip",
+        "bytes": 617087,
+        "sha256": "fdb9299245eaef005936a458ecf0787ecb43b114edc098dd17f43c279437505b",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "friends_whack_a_mole": {
+    "url": "/review/downloads/Acchiappa%20gli%20amici.zip",
+    "filename": "Acchiappa gli amici.zip",
+    "bytes": 623863,
+    "sha256": "a3c5384f89d82e6bb7d164cf316e607abe9b70d14caf6f87259ae791a9414995",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Acchiappa%20gli%20amici.zip",
+        "filename": "Acchiappa gli amici.zip",
+        "bytes": 623863,
+        "sha256": "a3c5384f89d82e6bb7d164cf316e607abe9b70d14caf6f87259ae791a9414995",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "friends_connect_four": {
+    "url": "/review/downloads/Quattro%20in%20fila.zip",
+    "filename": "Quattro in fila.zip",
+    "bytes": 875911,
+    "sha256": "fa66ffc7a37661d2290ded1ebe25380cd321e4eeaf3e6e8117e69dccf20c5c8c",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Quattro%20in%20fila.zip",
+        "filename": "Quattro in fila.zip",
+        "bytes": 875911,
+        "sha256": "fa66ffc7a37661d2290ded1ebe25380cd321e4eeaf3e6e8117e69dccf20c5c8c",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "friends_tic_tac_toe": {
+    "url": "/review/downloads/Tris%20tra%20amici.zip",
+    "filename": "Tris tra amici.zip",
+    "bytes": 748865,
+    "sha256": "7c29c43da9db25fcb419df8ca78d2cbdd3649405546fa9ea6738b7d7e95ea15f",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Tris%20tra%20amici.zip",
+        "filename": "Tris tra amici.zip",
+        "bytes": 748865,
+        "sha256": "7c29c43da9db25fcb419df8ca78d2cbdd3649405546fa9ea6738b7d7e95ea15f",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "friends_award_scratch": {
+    "url": "/review/downloads/Un%20premio%20per%20te.zip",
+    "filename": "Un premio per te.zip",
+    "bytes": 756088,
+    "sha256": "7f7a3879bc3fcd087cd8ac73c38bf08f824a36b3ba1a839a96db50e4ded9ee01",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Un%20premio%20per%20te.zip",
+        "filename": "Un premio per te.zip",
+        "bytes": 756088,
+        "sha256": "7f7a3879bc3fcd087cd8ac73c38bf08f824a36b3ba1a839a96db50e4ded9ee01",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "friends_tilt_pick": {
+    "url": "/review/downloads/Chi%20scegli%20tra%20amici.zip",
+    "filename": "Chi scegli tra amici.zip",
+    "bytes": 881754,
+    "sha256": "30bbd9738da3ac4d1c68f2217d9d24721745e24efd4e2dfe02b799f3b1211672",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Chi%20scegli%20tra%20amici.zip",
+        "filename": "Chi scegli tra amici.zip",
+        "bytes": 881754,
+        "sha256": "30bbd9738da3ac4d1c68f2217d9d24721745e24efd4e2dfe02b799f3b1211672",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "friends_crystal_fortune": {
+    "url": "/review/downloads/Svela%20il%20futuro.zip",
+    "filename": "Svela il futuro.zip",
+    "bytes": 434964,
+    "sha256": "509776cd648b3f50f83c491f76ba6cb107c290a2154a133f33c23fd671fb9f56",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Svela%20il%20futuro.zip",
+        "filename": "Svela il futuro.zip",
+        "bytes": 434964,
+        "sha256": "509776cd648b3f50f83c491f76ba6cb107c290a2154a133f33c23fd671fb9f56",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "friends_personality_quiz": {
+    "url": "/review/downloads/Che%20amico%20sei.zip",
+    "filename": "Che amico sei.zip",
+    "bytes": 754000,
+    "sha256": "488d896ce23cfec94ce1fbc7842043a1db8235381fbf91330fd760fae07f8ac8",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Che%20amico%20sei.zip",
+        "filename": "Che amico sei.zip",
+        "bytes": 754000,
+        "sha256": "488d896ce23cfec94ce1fbc7842043a1db8235381fbf91330fd760fae07f8ac8",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "meme_klondike": {
+    "url": "/review/downloads/Solitario%20dei%20meme.zip",
+    "filename": "Solitario dei meme.zip",
+    "bytes": 470818,
+    "sha256": "3e8415fe63380439f5066ccfbe8570df3b6d6ec11013fbfa0ad85fa56ca22eba",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Solitario%20dei%20meme.zip",
+        "filename": "Solitario dei meme.zip",
+        "bytes": 470818,
+        "sha256": "3e8415fe63380439f5066ccfbe8570df3b6d6ec11013fbfa0ad85fa56ca22eba",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "acupuncture_flick_125b": {
+    "url": "/review/downloads/Centra%20il%20punto.zip",
+    "filename": "Centra il punto.zip",
+    "bytes": 829506,
+    "sha256": "090f340c5fec8153427360194eb2adbf773770d5c6c3966fe21c566dbf5d3e3b",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Centra%20il%20punto.zip",
+        "filename": "Centra il punto.zip",
+        "bytes": 829506,
+        "sha256": "090f340c5fec8153427360194eb2adbf773770d5c6c3966fe21c566dbf5d3e3b",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "neon_ufo_runner_r1": {
+    "url": "/review/downloads/UFO%20in%20fuga.zip",
+    "filename": "UFO in fuga.zip",
+    "bytes": 2017285,
+    "sha256": "3a12f04035ddf0d49f53b842a65f3ca7e9a8415c6aa59063a75b19ce93940708",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/UFO%20in%20fuga.zip",
+        "filename": "UFO in fuga.zip",
+        "bytes": 2017285,
+        "sha256": "3a12f04035ddf0d49f53b842a65f3ca7e9a8415c6aa59063a75b19ce93940708",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
+  },
+  "orbit_switch_r1": {
+    "url": "/review/downloads/Cambia%20orbita.zip",
+    "filename": "Cambia orbita.zip",
+    "bytes": 157286,
+    "sha256": "222a2492e0d77518db9e948e2475fe4c424e6cd4ea31aa057265d188f6011c7e",
+    "language": "it",
+    "format": "template-v1",
+    "languages": {
+      "it": {
+        "url": "/review/downloads/Cambia%20orbita.zip",
+        "filename": "Cambia orbita.zip",
+        "bytes": 157286,
+        "sha256": "222a2492e0d77518db9e948e2475fe4c424e6cd4ea31aa057265d188f6011c7e",
+        "language": "it",
+        "format": "template-v1"
+      }
+    }
   }
 };
